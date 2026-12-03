@@ -95,10 +95,12 @@ typedef NS_ENUM(NSInteger, PsiphonConnectionState)
    - `RemoteServerListSignaturePublicKey`: This is the same field as above. It is required if either `RemoteServerListURLs` or `ObfuscatedServerListRootURLs` is supplied.
 
  Optional fields (if you don't need them, don't set them):
- - `DataStoreDirectory`: If not set, the library will use a sane location. Override if the client wants to restrict where operational data is kept. If overridden, the directory must already exist and be writable.
- - `RemoteServerListDownloadFilename`: If not set, the library will use a sane location. Override if the client wants to restrict where operational data is kept.
- - `ObfuscatedServerListDownloadDirectory`: If not set, the library will use a sane location. Override if the client wants to restrict where operational data is kept. If overridden, the directory must already exist and be writable.
+ - `DataRootDirectory`: If not set, the library will use a sane location; see `defaultDataRootDirectoryWithError:`. Override if the client wants to restrict where operational data is kept. If overridden, the directory must already exist and be writable. All persistent files, including the datastore and downloaded server lists, are stored under this directory.
+ - The legacy fields `DataStoreDirectory`, `RemoteServerListDownloadFilename`, and `ObfuscatedServerListDownloadDirectory` are deprecated and ignored. Files in those legacy locations are no longer migrated to `DataRootDirectory`.
  - `UpstreamProxyUrl`
+ - `UseUnixDomainSockets`
+ - `LocalSocksProxyUnixPath`
+ - `LocalHttpProxyUnixPath`
  - `EmitDiagnosticNotices`
  - `EgressRegion`
  - `EstablishTunnelTimeoutSeconds`
@@ -417,23 +419,6 @@ Returns the path where the rotated notices file will be created.
  @param ifNeeded  If TRUE, the tunnel will only be started if it's not already connected and healthy. If FALSE, the tunnel will be forced to stop and reconnect.
  @return TRUE if the connection start was successful, FALSE otherwise.
 
- @note On Wi-Fi, the network ID that tunnel-core uses to key per-network state, such as stored tactics and replay
- parameters, includes the BSSID when available. On iOS 14 and Mac Catalyst 14 and later, the BSSID is obtained with
- NEHotspotNetwork, which requires the `com.apple.developer.networking.wifi-info` entitlement in the process that
- runs PsiphonTunnel, such as the Network Extension, and one of Apple's conditions, such as an active VPN
- configuration or precise location authorization. Without them, NEHotspotNetwork returns nothing and the user is
- not prompted; the network ID then falls back to CNCopyCurrentNetworkInfo, which returns nothing to apps built
- with the iOS 19 SDK or later, and finally to the Wi-Fi interface address.
-
- @note The Wi-Fi network ID is chosen once per network, and kept until the network changes, as tunnel-core requires.
- It is chosen before the library starts, so this method waits up to 1 second for the BSSID; if it is not fetched in
- time, then the fallback network ID is used for that network, and the BSSID is ignored when it arrives.
- NEHotspotNetwork reports the BSSID on the main queue, so it cannot arrive while the main thread is blocked: when this
- method is called on the main thread, it does not wait, and the fallback network ID is typically used for the current
- network; later networks are unaffected. To use the BSSID for the current network, call this method off the main
- thread. This method returns only after the library has started or failed to start, which may take longer than 1
- second.
-
  @warning Direct calls from a TunneledAppDelegate callback is unsupported as this can deadlock.
  */
 - (BOOL)start:(BOOL)ifNeeded;
@@ -623,9 +608,6 @@ Returns the path where the rotated notices file will be created.
  @warning An ongoing feedback upload started with `startSendFeedback:` should be stopped with `stopSendFeedback` before the
  process exits. This ensures that any underlying resources are cleaned up; failing to do so may result in data store corruption or other
  undefined behavior.
- @warning `PsiphonTunnel.start:` and `startSendFeedback:`  both make an attempt to migrate persistent files from legacy locations in a
- one-time operation. If these functions are called in parallel, then there is a chance that the migration attempts could execute at the same
- time and result in non-fatal errors in one, or both, of the migration operations.
  */
 - (void)startSendFeedback:(NSString * _Nonnull)feedbackJson
        feedbackConfigJson:(id _Nonnull)feedbackConfigJson

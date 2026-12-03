@@ -2,516 +2,478 @@
 triple:          'arm64-apple-darwin'
 binary-path:     '/Users/build/Library/Developer/Xcode/DerivedData/PsiphonTunnel-csfemocimaemcjamavrmqjufsfxu/Build/Intermediates.noindex/ArchiveIntermediates/PsiphonTunnel/InstallationBuildProductsLocation/Library/Frameworks/PsiphonTunnel.framework/Versions/A/PsiphonTunnel'
 relocations:
-  - { offset: 0x10BBBE, size: 0x8, addend: 0x0, symName: _PsiphonTunnelVersionString, symObjAddr: 0x0, symBinAddr: 0x81C158, symSize: 0x0 }
-  - { offset: 0x10BBF3, size: 0x8, addend: 0x0, symName: _PsiphonTunnelVersionNumber, symObjAddr: 0x38, symBinAddr: 0x81C190, symSize: 0x0 }
-  - { offset: 0x10BC30, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser init]', symObjAddr: 0x0, symBinAddr: 0x1440, symSize: 0xB4 }
-  - { offset: 0x10BC3E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser parse:]', symObjAddr: 0x490, symBinAddr: 0x18D0, symSize: 0x578 }
-  - { offset: 0x10BEEF, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser init]', symObjAddr: 0x0, symBinAddr: 0x1440, symSize: 0xB4 }
-  - { offset: 0x10BF26, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser tokenName:]', symObjAddr: 0xB4, symBinAddr: 0x14F4, symSize: 0x28 }
-  - { offset: 0x10BF67, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleObjectStart]', symObjAddr: 0xDC, symBinAddr: 0x151C, symSize: 0x88 }
-  - { offset: 0x10BF9A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleObjectEnd:]', symObjAddr: 0x164, symBinAddr: 0x15A4, symSize: 0x8C }
-  - { offset: 0x10BFDD, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleArrayStart]', symObjAddr: 0x1F0, symBinAddr: 0x1630, symSize: 0x88 }
-  - { offset: 0x10C010, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleArrayEnd:]', symObjAddr: 0x278, symBinAddr: 0x16B8, symSize: 0x8C }
-  - { offset: 0x10C053, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleTokenNotExpectedHere:]', symObjAddr: 0x304, symBinAddr: 0x1744, symSize: 0x18C }
-  - { offset: 0x10C142, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser decodeHexQuad:]', symObjAddr: 0xA08, symBinAddr: 0x1E48, symSize: 0x6C }
-  - { offset: 0x10C1C8, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser decodeStringToken:length:]', symObjAddr: 0xA74, symBinAddr: 0x1EB4, symSize: 0x2A8 }
-  - { offset: 0x10C27F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser stop]', symObjAddr: 0xD1C, symBinAddr: 0x215C, symSize: 0xC }
-  - { offset: 0x10C2B1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser state]', symObjAddr: 0xD28, symBinAddr: 0x2168, symSize: 0x18 }
-  - { offset: 0x10C2E8, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser setState:]', symObjAddr: 0xD40, symBinAddr: 0x2180, symSize: 0xC }
-  - { offset: 0x10C329, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser delegate]', symObjAddr: 0xD4C, symBinAddr: 0x218C, symSize: 0x18 }
-  - { offset: 0x10C360, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser setDelegate:]', symObjAddr: 0xD64, symBinAddr: 0x21A4, symSize: 0xC }
-  - { offset: 0x10C3A1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser .cxx_destruct]', symObjAddr: 0xD70, symBinAddr: 0x21B0, symSize: 0x40 }
-  - { offset: 0x10C44D, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriter initialize]', symObjAddr: 0x0, symBinAddr: 0x21F0, symSize: 0xC0 }
-  - { offset: 0x10C475, size: 0x8, addend: 0x0, symName: _kTrue, symObjAddr: 0x6EE8, symBinAddr: 0x132EC90, symSize: 0x0 }
-  - { offset: 0x10C490, size: 0x8, addend: 0x0, symName: _kFalse, symObjAddr: 0x6EF0, symBinAddr: 0x132EC98, symSize: 0x0 }
-  - { offset: 0x10C4A6, size: 0x8, addend: 0x0, symName: _kPositiveInfinity, symObjAddr: 0x6ED8, symBinAddr: 0x132EC80, symSize: 0x0 }
-  - { offset: 0x10C4BC, size: 0x8, addend: 0x0, symName: _kNegativeInfinity, symObjAddr: 0x6EE0, symBinAddr: 0x132EC88, symSize: 0x0 }
-  - { offset: 0x10C63D, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriter initialize]', symObjAddr: 0x0, symBinAddr: 0x21F0, symSize: 0xC0 }
-  - { offset: 0x10C66C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter init]', symObjAddr: 0xC0, symBinAddr: 0x22B0, symSize: 0xC4 }
-  - { offset: 0x10C6A3, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter appendBytes:length:]', symObjAddr: 0x184, symBinAddr: 0x2374, symSize: 0x4C }
-  - { offset: 0x10C6F6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObject:]', symObjAddr: 0x1D0, symBinAddr: 0x23C0, symSize: 0x248 }
-  - { offset: 0x10C764, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArray:]', symObjAddr: 0x418, symBinAddr: 0x2608, symSize: 0x140 }
-  - { offset: 0x10C7C2, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObjectOpen]', symObjAddr: 0x558, symBinAddr: 0x2748, symSize: 0x170 }
-  - { offset: 0x10C7F9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObjectClose]', symObjAddr: 0x6C8, symBinAddr: 0x28B8, symSize: 0xEC }
-  - { offset: 0x10C840, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArrayOpen]', symObjAddr: 0x7B4, symBinAddr: 0x29A4, symSize: 0x170 }
-  - { offset: 0x10C877, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArrayClose]', symObjAddr: 0x924, symBinAddr: 0x2B14, symSize: 0x11C }
-  - { offset: 0x10C8BE, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNull]', symObjAddr: 0xA40, symBinAddr: 0x2C30, symSize: 0x100 }
-  - { offset: 0x10C8F5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeBool:]', symObjAddr: 0xB40, symBinAddr: 0x2D30, symSize: 0x124 }
-  - { offset: 0x10C93C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeValue:]', symObjAddr: 0xC64, symBinAddr: 0x2E54, symSize: 0x1AC }
-  - { offset: 0x10C9A7, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeString:]', symObjAddr: 0xE10, symBinAddr: 0x3000, symSize: 0x40C }
-  - { offset: 0x10CABB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNumber:]', symObjAddr: 0x121C, symBinAddr: 0x340C, symSize: 0x280 }
-  - { offset: 0x10CAE0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeString:].cold.1', symObjAddr: 0x1594, symBinAddr: 0x8170B4, symSize: 0x38 }
-  - { offset: 0x10CB0F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNumber:]', symObjAddr: 0x121C, symBinAddr: 0x340C, symSize: 0x280 }
-  - { offset: 0x10CB8A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter state]', symObjAddr: 0x149C, symBinAddr: 0x368C, symSize: 0x18 }
-  - { offset: 0x10CBC1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setState:]', symObjAddr: 0x14B4, symBinAddr: 0x36A4, symSize: 0xC }
-  - { offset: 0x10CC02, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter stateStack]', symObjAddr: 0x14C0, symBinAddr: 0x36B0, symSize: 0x8 }
-  - { offset: 0x10CC39, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter delegate]', symObjAddr: 0x14C8, symBinAddr: 0x36B8, symSize: 0x18 }
-  - { offset: 0x10CC70, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setDelegate:]', symObjAddr: 0x14E0, symBinAddr: 0x36D0, symSize: 0xC }
-  - { offset: 0x10CCB1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter maxDepth]', symObjAddr: 0x14EC, symBinAddr: 0x36DC, symSize: 0x8 }
-  - { offset: 0x10CCE8, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setMaxDepth:]', symObjAddr: 0x14F4, symBinAddr: 0x36E4, symSize: 0x8 }
-  - { offset: 0x10CD25, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter humanReadable]', symObjAddr: 0x14FC, symBinAddr: 0x36EC, symSize: 0x8 }
-  - { offset: 0x10CD5C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setHumanReadable:]', symObjAddr: 0x1504, symBinAddr: 0x36F4, symSize: 0x8 }
-  - { offset: 0x10CD97, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter sortKeys]', symObjAddr: 0x150C, symBinAddr: 0x36FC, symSize: 0x8 }
-  - { offset: 0x10CDCE, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setSortKeys:]', symObjAddr: 0x1514, symBinAddr: 0x3704, symSize: 0x8 }
-  - { offset: 0x10CE09, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter sortKeysComparator]', symObjAddr: 0x151C, symBinAddr: 0x370C, symSize: 0x8 }
-  - { offset: 0x10CE40, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setSortKeysComparator:]', symObjAddr: 0x1524, symBinAddr: 0x3714, symSize: 0x8 }
-  - { offset: 0x10CE7F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter error]', symObjAddr: 0x152C, symBinAddr: 0x371C, symSize: 0x8 }
-  - { offset: 0x10CEB6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setError:]', symObjAddr: 0x1534, symBinAddr: 0x3724, symSize: 0x8 }
-  - { offset: 0x10CEF5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter .cxx_destruct]', symObjAddr: 0x153C, symBinAddr: 0x372C, symSize: 0x58 }
-  - { offset: 0x10CFA7, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim initWithHandler:]', symObjAddr: 0x0, symBinAddr: 0x3784, symSize: 0x78 }
-  - { offset: 0x10D050, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim initWithHandler:]', symObjAddr: 0x0, symBinAddr: 0x3784, symSize: 0x78 }
-  - { offset: 0x10D097, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim sendFeedbackCompleted:]', symObjAddr: 0x78, symBinAddr: 0x37FC, symSize: 0x18 }
-  - { offset: 0x10D0E4, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim .cxx_destruct]', symObjAddr: 0x90, symBinAddr: 0x3814, symSize: 0xC }
-  - { offset: 0x10D213, size: 0x8, addend: 0x0, symName: '+[PsiphonClientPlatform getClientPlatform]', symObjAddr: 0x0, symBinAddr: 0x3820, symSize: 0x304 }
-  - { offset: 0x10D221, size: 0x8, addend: 0x0, symName: '+[PsiphonClientPlatform getClientPlatform]', symObjAddr: 0x0, symBinAddr: 0x3820, symSize: 0x304 }
-  - { offset: 0x10D370, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x3B24, symSize: 0x8 }
-  - { offset: 0x10D38C, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectStart sharedInstance]', symObjAddr: 0xDC, symBinAddr: 0x3C00, symSize: 0x80 }
-  - { offset: 0x10D3B6, size: 0x8, addend: 0x0, symName: _sharedInstance.state, symObjAddr: 0x4228, symBinAddr: 0x132ECA0, symSize: 0x0 }
-  - { offset: 0x10D403, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectKey sharedInstance]', symObjAddr: 0x1D8, symBinAddr: 0x3CFC, symSize: 0x80 }
-  - { offset: 0x10D42D, size: 0x8, addend: 0x0, symName: _sharedInstance.state.11, symObjAddr: 0x4230, symBinAddr: 0x132ECA8, symSize: 0x0 }
-  - { offset: 0x10D450, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectValue sharedInstance]', symObjAddr: 0x26C, symBinAddr: 0x3D90, symSize: 0x80 }
-  - { offset: 0x10D47A, size: 0x8, addend: 0x0, symName: _sharedInstance.state.14, symObjAddr: 0x4238, symBinAddr: 0x132ECB0, symSize: 0x0 }
-  - { offset: 0x10D49D, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateArrayStart sharedInstance]', symObjAddr: 0x36C, symBinAddr: 0x3E90, symSize: 0x80 }
-  - { offset: 0x10D4C7, size: 0x8, addend: 0x0, symName: _sharedInstance.state.19, symObjAddr: 0x4240, symBinAddr: 0x132ECB8, symSize: 0x0 }
-  - { offset: 0x10D4EA, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateArrayValue sharedInstance]', symObjAddr: 0x444, symBinAddr: 0x3F68, symSize: 0x80 }
-  - { offset: 0x10D514, size: 0x8, addend: 0x0, symName: _sharedInstance.state.22, symObjAddr: 0x4248, symBinAddr: 0x132ECC0, symSize: 0x0 }
-  - { offset: 0x10D537, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateStart sharedInstance]', symObjAddr: 0x4D8, symBinAddr: 0x3FFC, symSize: 0x80 }
-  - { offset: 0x10D561, size: 0x8, addend: 0x0, symName: _sharedInstance.state.24, symObjAddr: 0x4250, symBinAddr: 0x132ECC8, symSize: 0x0 }
-  - { offset: 0x10D584, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateComplete sharedInstance]', symObjAddr: 0x5B4, symBinAddr: 0x40D8, symSize: 0x80 }
-  - { offset: 0x10D5AE, size: 0x8, addend: 0x0, symName: _sharedInstance.state.27, symObjAddr: 0x4258, symBinAddr: 0x132ECD0, symSize: 0x0 }
-  - { offset: 0x10D5D1, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateError sharedInstance]', symObjAddr: 0x658, symBinAddr: 0x417C, symSize: 0x80 }
-  - { offset: 0x10D5FB, size: 0x8, addend: 0x0, symName: _sharedInstance.state.31, symObjAddr: 0x4260, symBinAddr: 0x132ECD8, symSize: 0x0 }
-  - { offset: 0x10D6AE, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x3B24, symSize: 0x8 }
-  - { offset: 0x10D6E1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState isInvalidState:]', symObjAddr: 0x8, symBinAddr: 0x3B2C, symSize: 0x8 }
-  - { offset: 0x10D720, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState appendSeparator:]', symObjAddr: 0x10, symBinAddr: 0x3B34, symSize: 0x4 }
-  - { offset: 0x10D75B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState expectingKey:]', symObjAddr: 0x14, symBinAddr: 0x3B38, symSize: 0x8 }
-  - { offset: 0x10D79A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState transitionState:]', symObjAddr: 0x1C, symBinAddr: 0x3B40, symSize: 0x4 }
-  - { offset: 0x10D7D5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState appendWhitespace:]', symObjAddr: 0x20, symBinAddr: 0x3B44, symSize: 0xBC }
-  - { offset: 0x10D833, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectStart transitionState:]', symObjAddr: 0x15C, symBinAddr: 0x3C80, symSize: 0x58 }
-  - { offset: 0x10D872, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectStart expectingKey:]', symObjAddr: 0x1B4, symBinAddr: 0x3CD8, symSize: 0x24 }
-  - { offset: 0x10D8B5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectKey appendSeparator:]', symObjAddr: 0x258, symBinAddr: 0x3D7C, symSize: 0x14 }
-  - { offset: 0x10D8F4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue appendSeparator:]', symObjAddr: 0x2EC, symBinAddr: 0x3E10, symSize: 0x14 }
-  - { offset: 0x10D933, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue transitionState:]', symObjAddr: 0x300, symBinAddr: 0x3E24, symSize: 0x58 }
-  - { offset: 0x10D972, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue appendWhitespace:]', symObjAddr: 0x358, symBinAddr: 0x3E7C, symSize: 0x14 }
-  - { offset: 0x10D9B1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateArrayStart transitionState:]', symObjAddr: 0x3EC, symBinAddr: 0x3F10, symSize: 0x58 }
-  - { offset: 0x10D9F0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateArrayValue appendSeparator:]', symObjAddr: 0x4C4, symBinAddr: 0x3FE8, symSize: 0x14 }
-  - { offset: 0x10DA2F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateStart transitionState:]', symObjAddr: 0x558, symBinAddr: 0x407C, symSize: 0x58 }
-  - { offset: 0x10DA6E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateStart appendSeparator:]', symObjAddr: 0x5B0, symBinAddr: 0x40D4, symSize: 0x4 }
-  - { offset: 0x10DAA9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateComplete isInvalidState:]', symObjAddr: 0x634, symBinAddr: 0x4158, symSize: 0x24 }
-  - { offset: 0x10DC41, size: 0x8, addend: 0x0, symName: '+[IPv6Synthesizer IPv4ToIPv6:]', symObjAddr: 0x0, symBinAddr: 0x41FC, symSize: 0x64 }
-  - { offset: 0x10DC50, size: 0x8, addend: 0x0, symName: '+[IPv6Synthesizer IPv4ToIPv6:]', symObjAddr: 0x0, symBinAddr: 0x41FC, symSize: 0x64 }
-  - { offset: 0x10DD81, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser init]', symObjAddr: 0x0, symBinAddr: 0x4260, symSize: 0x14 }
-  - { offset: 0x10E06E, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser init]', symObjAddr: 0x0, symBinAddr: 0x4260, symSize: 0x14 }
-  - { offset: 0x10E0A1, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser multiRootParserWithBlock:errorHandler:]', symObjAddr: 0x14, symBinAddr: 0x4274, symSize: 0x10 }
-  - { offset: 0x10E0F4, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser unwrapRootArrayParserWithBlock:errorHandler:]', symObjAddr: 0x24, symBinAddr: 0x4284, symSize: 0x10 }
-  - { offset: 0x10E147, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser parserWithBlock:allowMultiRoot:unwrapRootArray:errorHandler:]', symObjAddr: 0x34, symBinAddr: 0x4294, symSize: 0x8C }
-  - { offset: 0x10E1BE, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser initWithBlock:processBlock:multiRoot:unwrapRootArray:maxDepth:errorHandler:]', symObjAddr: 0xC0, symBinAddr: 0x4320, symSize: 0x1A8 }
-  - { offset: 0x10E255, size: 0x8, addend: 0x0, symName: '___92-[SBJson4Parser initWithBlock:processBlock:multiRoot:unwrapRootArray:maxDepth:errorHandler:]_block_invoke', symObjAddr: 0x268, symBinAddr: 0x44C8, symSize: 0x28 }
-  - { offset: 0x10E2AA, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser pop]', symObjAddr: 0x290, symBinAddr: 0x44F0, symSize: 0xC8 }
-  - { offset: 0x10E2ED, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFound:isValue:]', symObjAddr: 0x358, symBinAddr: 0x45B8, symSize: 0x188 }
-  - { offset: 0x10E39C, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectStart]', symObjAddr: 0x4E0, symBinAddr: 0x4740, symSize: 0x7C }
-  - { offset: 0x10E3CF, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectKey:]', symObjAddr: 0x55C, symBinAddr: 0x47BC, symSize: 0x8 }
-  - { offset: 0x10E410, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectEnd]', symObjAddr: 0x564, symBinAddr: 0x47C4, symSize: 0x50 }
-  - { offset: 0x10E453, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundArrayStart]', symObjAddr: 0x5B4, symBinAddr: 0x4814, symSize: 0x90 }
-  - { offset: 0x10E486, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundArrayEnd]', symObjAddr: 0x644, symBinAddr: 0x48A4, symSize: 0x6C }
-  - { offset: 0x10E4D8, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser maxDepthError]', symObjAddr: 0x6B0, symBinAddr: 0x4910, symSize: 0x110 }
-  - { offset: 0x10E536, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundBoolean:]', symObjAddr: 0x7C0, symBinAddr: 0x4A20, symSize: 0x48 }
-  - { offset: 0x10E579, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundNull]', symObjAddr: 0x808, symBinAddr: 0x4A68, symSize: 0x48 }
-  - { offset: 0x10E5AC, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundNumber:]', symObjAddr: 0x850, symBinAddr: 0x4AB0, symSize: 0x8 }
-  - { offset: 0x10E5EB, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundString:]', symObjAddr: 0x858, symBinAddr: 0x4AB8, symSize: 0x8 }
-  - { offset: 0x10E62A, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundError:]', symObjAddr: 0x860, symBinAddr: 0x4AC0, symSize: 0x10 }
-  - { offset: 0x10E682, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser addToPath]', symObjAddr: 0x870, symBinAddr: 0x4AD0, symSize: 0x100 }
-  - { offset: 0x10E6B6, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser pathString]', symObjAddr: 0x970, symBinAddr: 0x4BD0, symSize: 0x138 }
-  - { offset: 0x10E71F, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserShouldSupportManyDocuments]', symObjAddr: 0xAA8, symBinAddr: 0x4D08, symSize: 0x8 }
-  - { offset: 0x10E757, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parse:]', symObjAddr: 0xAB0, symBinAddr: 0x4D10, symSize: 0x8 }
-  - { offset: 0x10E79E, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser .cxx_destruct]', symObjAddr: 0xAB8, symBinAddr: 0x4D18, symSize: 0x84 }
-  - { offset: 0x10E8BC, size: 0x8, addend: 0x0, symName: _getIPv6ForIPv4, symObjAddr: 0x0, symBinAddr: 0x4D9C, symSize: 0xB4 }
-  - { offset: 0x10E8DB, size: 0x8, addend: 0x0, symName: _getIPv6ForIPv4, symObjAddr: 0x0, symBinAddr: 0x4D9C, symSize: 0xB4 }
-  - { offset: 0x10EAE7, size: 0x8, addend: 0x0, symName: '+[NetworkID getNetworkIDWithReachability:andCurrentNetworkStatus:tunnelWholeDevice:wifiBSSID:warning:]', symObjAddr: 0x0, symBinAddr: 0x4E50, symSize: 0xC0 }
-  - { offset: 0x10EB59, size: 0x8, addend: 0x0, symName: '+[NetworkID getNetworkIDWithReachability:andCurrentNetworkStatus:tunnelWholeDevice:wifiBSSID:warning:]', symObjAddr: 0x0, symBinAddr: 0x4E50, symSize: 0xC0 }
-  - { offset: 0x10EBEC, size: 0x8, addend: 0x0, symName: '+[NetworkID vpnNetworkIDWithTunnelWholeDevice:]', symObjAddr: 0xC0, symBinAddr: 0x4F10, symSize: 0x1C0 }
-  - { offset: 0x10EC7F, size: 0x8, addend: 0x0, symName: '+[NetworkID networkIDWithReachability:andCurrentNetworkStatus:wifiBSSID:warning:]', symObjAddr: 0x280, symBinAddr: 0x50D0, symSize: 0x42C }
-  - { offset: 0x10EDFC, size: 0x8, addend: 0x0, symName: '___81+[NetworkID networkIDWithReachability:andCurrentNetworkStatus:wifiBSSID:warning:]_block_invoke', symObjAddr: 0x6AC, symBinAddr: 0x54FC, symSize: 0xC }
-  - { offset: 0x10EE27, size: 0x8, addend: 0x0, symName: '___81+[NetworkID networkIDWithReachability:andCurrentNetworkStatus:wifiBSSID:warning:]_block_invoke_2', symObjAddr: 0x6B8, symBinAddr: 0x5508, symSize: 0x18 }
-  - { offset: 0x10EE86, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x6D0, symBinAddr: 0x5520, symSize: 0x8 }
-  - { offset: 0x10EEAD, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x6D8, symBinAddr: 0x5528, symSize: 0x8 }
-  - { offset: 0x10EECC, size: 0x8, addend: 0x0, symName: '+[NetworkID wifiNetworkIDWithBSSID:currentNetworkInfoBSSIDs:interfaceAddress:warning:]', symObjAddr: 0x6E0, symBinAddr: 0x5530, symSize: 0x2AC }
-  - { offset: 0x10EFB5, size: 0x8, addend: 0x0, symName: '+[NetworkID currentNetworkInfoBSSIDs]', symObjAddr: 0x98C, symBinAddr: 0x57DC, symSize: 0x1A0 }
-  - { offset: 0x10F34E, size: 0x8, addend: 0x0, symName: _checkReadWritePermissions, symObjAddr: 0x0, symBinAddr: 0x597C, symSize: 0x8 }
-  - { offset: 0x10F35C, size: 0x8, addend: 0x0, symName: _checkReadWritePermissions, symObjAddr: 0x0, symBinAddr: 0x597C, symSize: 0x8 }
-  - { offset: 0x10F376, size: 0x8, addend: 0x0, symName: _checkJailbreakSymLink, symObjAddr: 0x8, symBinAddr: 0x5984, symSize: 0x48 }
-  - { offset: 0x10F3FF, size: 0x8, addend: 0x0, symName: _checkJailbreakSymlinks, symObjAddr: 0x50, symBinAddr: 0x59CC, symSize: 0x150 }
-  - { offset: 0x10F457, size: 0x8, addend: 0x0, symName: _checkJailbreakFile, symObjAddr: 0x1A0, symBinAddr: 0x5B1C, symSize: 0x30 }
-  - { offset: 0x10F4E3, size: 0x8, addend: 0x0, symName: _checkJailbreakFiles, symObjAddr: 0x1D0, symBinAddr: 0x5B4C, symSize: 0x178 }
-  - { offset: 0x10F56E, size: 0x8, addend: 0x0, symName: '+[JailbreakCheck isDeviceJailbroken]', symObjAddr: 0x348, symBinAddr: 0x5CC4, symSize: 0x24 }
-  - { offset: 0x10F62E, size: 0x8, addend: 0x0, symName: '-[NetworkPathState initWithNetworkReachability:path:defaultActiveInterfaceName:]', symObjAddr: 0x0, symBinAddr: 0x5CE8, symSize: 0xAC }
-  - { offset: 0x10F83B, size: 0x8, addend: 0x0, symName: '-[NetworkPathState initWithNetworkReachability:path:defaultActiveInterfaceName:]', symObjAddr: 0x0, symBinAddr: 0x5CE8, symSize: 0xAC }
-  - { offset: 0x10F8A2, size: 0x8, addend: 0x0, symName: '-[NetworkPathState status]', symObjAddr: 0xAC, symBinAddr: 0x5D94, symSize: 0x8 }
-  - { offset: 0x10F8D9, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setStatus:]', symObjAddr: 0xB4, symBinAddr: 0x5D9C, symSize: 0x8 }
-  - { offset: 0x10F916, size: 0x8, addend: 0x0, symName: '-[NetworkPathState path]', symObjAddr: 0xBC, symBinAddr: 0x5DA4, symSize: 0x8 }
-  - { offset: 0x10F94D, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setPath:]', symObjAddr: 0xC4, symBinAddr: 0x5DAC, symSize: 0xC }
-  - { offset: 0x10F98E, size: 0x8, addend: 0x0, symName: '-[NetworkPathState defaultActiveInterfaceName]', symObjAddr: 0xD0, symBinAddr: 0x5DB8, symSize: 0x8 }
-  - { offset: 0x10F9C5, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setDefaultActiveInterfaceName:]', symObjAddr: 0xD8, symBinAddr: 0x5DC0, symSize: 0xC }
-  - { offset: 0x10FA06, size: 0x8, addend: 0x0, symName: '-[NetworkPathState .cxx_destruct]', symObjAddr: 0xE4, symBinAddr: 0x5DCC, symSize: 0x30 }
-  - { offset: 0x10FA39, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification initWithReachabilityStatus:curDefaultActiveInterfaceName:prevDefaultActiveInterfaceName:]', symObjAddr: 0x114, symBinAddr: 0x5DFC, symSize: 0xAC }
-  - { offset: 0x10FAA0, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification reachabilityStatus]', symObjAddr: 0x1C0, symBinAddr: 0x5EA8, symSize: 0x8 }
-  - { offset: 0x10FAD7, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setReachabilityStatus:]', symObjAddr: 0x1C8, symBinAddr: 0x5EB0, symSize: 0x8 }
-  - { offset: 0x10FB14, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification curDefaultActiveInterfaceName]', symObjAddr: 0x1D0, symBinAddr: 0x5EB8, symSize: 0x8 }
-  - { offset: 0x10FB4B, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setCurDefaultActiveInterfaceName:]', symObjAddr: 0x1D8, symBinAddr: 0x5EC0, symSize: 0xC }
-  - { offset: 0x10FB8C, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification prevDefaultActiveInterfaceName]', symObjAddr: 0x1E4, symBinAddr: 0x5ECC, symSize: 0x8 }
-  - { offset: 0x10FBC3, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setPrevDefaultActiveInterfaceName:]', symObjAddr: 0x1EC, symBinAddr: 0x5ED4, symSize: 0xC }
-  - { offset: 0x10FC04, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification .cxx_destruct]', symObjAddr: 0x1F8, symBinAddr: 0x5EE0, symSize: 0x30 }
-  - { offset: 0x10FC37, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor initialize]', symObjAddr: 0x228, symBinAddr: 0x5F10, symSize: 0x8C }
-  - { offset: 0x10FCB6, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor init]', symObjAddr: 0x2B4, symBinAddr: 0x5F9C, symSize: 0x50 }
-  - { offset: 0x10FCED, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor initWithLogger:]', symObjAddr: 0x304, symBinAddr: 0x5FEC, symSize: 0x80 }
-  - { offset: 0x10FD34, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor log:]', symObjAddr: 0x384, symBinAddr: 0x606C, symSize: 0x18 }
-  - { offset: 0x10FD81, size: 0x8, addend: 0x0, symName: _nw_path_interface_type, symObjAddr: 0x39C, symBinAddr: 0x6084, symSize: 0x7C }
-  - { offset: 0x10FE34, size: 0x8, addend: 0x0, symName: _nw_interface_type_network_reachability, symObjAddr: 0x418, symBinAddr: 0x6100, symSize: 0x14 }
-  - { offset: 0x10FE53, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor start]', symObjAddr: 0x42C, symBinAddr: 0x6114, symSize: 0x12C }
-  - { offset: 0x10FF9C, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x558, symBinAddr: 0x6240, symSize: 0x10 }
-  - { offset: 0x10FFC1, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x568, symBinAddr: 0x6250, symSize: 0x8 }
-  - { offset: 0x10FFE0, size: 0x8, addend: 0x0, symName: '___28-[DefaultRouteMonitor start]_block_invoke', symObjAddr: 0x570, symBinAddr: 0x6258, symSize: 0x88 }
-  - { offset: 0x11007E, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40r, symObjAddr: 0x5F8, symBinAddr: 0x62E0, symSize: 0x34 }
-  - { offset: 0x1100A7, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40r, symObjAddr: 0x62C, symBinAddr: 0x6314, symSize: 0x2C }
-  - { offset: 0x1100C6, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor stop]', symObjAddr: 0x658, symBinAddr: 0x6340, symSize: 0x5C }
-  - { offset: 0x110121, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]', symObjAddr: 0x6B4, symBinAddr: 0x639C, symSize: 0x504 }
-  - { offset: 0x1102CE, size: 0x8, addend: 0x0, symName: _pathUpdateIsRedundant, symObjAddr: 0xBB8, symBinAddr: 0x68A0, symSize: 0x114 }
-  - { offset: 0x110419, size: 0x8, addend: 0x0, symName: '___58-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]_block_invoke', symObjAddr: 0xCCC, symBinAddr: 0x69B4, symSize: 0x118 }
-  - { offset: 0x110538, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s, symObjAddr: 0xDE4, symBinAddr: 0x6ACC, symSize: 0x30 }
-  - { offset: 0x110561, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0xE14, symBinAddr: 0x6AFC, symSize: 0x30 }
-  - { offset: 0x110580, size: 0x8, addend: 0x0, symName: '___58-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]_block_invoke.67', symObjAddr: 0xE44, symBinAddr: 0x6B2C, symSize: 0x70 }
-  - { offset: 0x1105BE, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathDebugInfo:]', symObjAddr: 0xEC4, symBinAddr: 0x6B9C, symSize: 0x1A4 }
-  - { offset: 0x11076E, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor reachabilityChangedNotification]', symObjAddr: 0x1068, symBinAddr: 0x6D40, symSize: 0xC }
-  - { offset: 0x1107A2, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor startNotifier]', symObjAddr: 0x1074, symBinAddr: 0x6D4C, symSize: 0x34 }
-  - { offset: 0x1107DA, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor stopNotifier]', symObjAddr: 0x10A8, symBinAddr: 0x6D80, symSize: 0x2C }
-  - { offset: 0x11080E, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor reachabilityStatus]', symObjAddr: 0x10D4, symBinAddr: 0x6DAC, symSize: 0x3C }
-  - { offset: 0x110846, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor reachabilityStatusDebugInfo]', symObjAddr: 0x1110, symBinAddr: 0x6DE8, symSize: 0x74 }
-  - { offset: 0x11087E, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor interfaceTypeToString:]', symObjAddr: 0x1184, symBinAddr: 0x6E5C, symSize: 0x24 }
-  - { offset: 0x1108C1, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathStatusToString:]', symObjAddr: 0x11A8, symBinAddr: 0x6E80, symSize: 0x24 }
-  - { offset: 0x110904, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathInterfaces:withType:]', symObjAddr: 0x11CC, symBinAddr: 0x6EA4, symSize: 0xA4 }
-  - { offset: 0x110988, size: 0x8, addend: 0x0, symName: '___47+[DefaultRouteMonitor pathInterfaces:withType:]_block_invoke', symObjAddr: 0x1270, symBinAddr: 0x6F48, symSize: 0x50 }
-  - { offset: 0x1109FA, size: 0x8, addend: 0x0, symName: _interfaceIsEqual, symObjAddr: 0x12C0, symBinAddr: 0x6F98, symSize: 0xB0 }
-  - { offset: 0x110B02, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor pathState]', symObjAddr: 0x1370, symBinAddr: 0x7048, symSize: 0xC }
-  - { offset: 0x110B39, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor setPathState:]', symObjAddr: 0x137C, symBinAddr: 0x7054, symSize: 0x8 }
-  - { offset: 0x110B78, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor .cxx_destruct]', symObjAddr: 0x1384, symBinAddr: 0x705C, symSize: 0x54 }
-  - { offset: 0x110EF0, size: 0x8, addend: 0x0, symName: _NetworkInterfaceSelectAddress, symObjAddr: 0x0, symBinAddr: 0x70B0, symSize: 0xF4 }
-  - { offset: 0x110F43, size: 0x8, addend: 0x0, symName: _NetworkInterfaceSelectAddress, symObjAddr: 0x0, symBinAddr: 0x70B0, symSize: 0xF4 }
-  - { offset: 0x11104B, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getInterfaceAddress:error:]', symObjAddr: 0xF4, symBinAddr: 0x71A4, symSize: 0x1FC }
-  - { offset: 0x111228, size: 0x8, addend: 0x0, symName: '+[NetworkInterface activeInterfaces:]', symObjAddr: 0x2F0, symBinAddr: 0x73A0, symSize: 0x1AC }
-  - { offset: 0x11130B, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterface:currentNetworkStatus:]', symObjAddr: 0x49C, symBinAddr: 0x754C, symSize: 0x268 }
-  - { offset: 0x1113A4, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterfaceWithReachability:andCurrentNetworkStatus:error:]', symObjAddr: 0x704, symBinAddr: 0x77B4, symSize: 0x1EC }
-  - { offset: 0x111436, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterfaceAddressWithReachability:andCurrentNetworkStatus:error:]', symObjAddr: 0x8F0, symBinAddr: 0x79A0, symSize: 0x364 }
-  - { offset: 0x1116A5, size: 0x8, addend: 0x0, symName: '+[WiFiNetworkInfo defaultFetcher]', symObjAddr: 0x0, symBinAddr: 0x7D04, symSize: 0xC }
-  - { offset: 0x11186D, size: 0x8, addend: 0x0, symName: '+[WiFiNetworkInfo defaultFetcher]', symObjAddr: 0x0, symBinAddr: 0x7D04, symSize: 0xC }
-  - { offset: 0x1118A0, size: 0x8, addend: 0x0, symName: '___33+[WiFiNetworkInfo defaultFetcher]_block_invoke', symObjAddr: 0xC, symBinAddr: 0x7D10, symSize: 0xB4 }
-  - { offset: 0x1118F1, size: 0x8, addend: 0x0, symName: '___33+[WiFiNetworkInfo defaultFetcher]_block_invoke_2', symObjAddr: 0xC0, symBinAddr: 0x7DC4, symSize: 0x44 }
-  - { offset: 0x111957, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b, symObjAddr: 0x104, symBinAddr: 0x7E08, symSize: 0x10 }
-  - { offset: 0x111980, size: 0x8, addend: 0x0, symName: '+[WiFiNetworkInfo acceptedBSSID:]', symObjAddr: 0x11C, symBinAddr: 0x7E18, symSize: 0x21C }
-  - { offset: 0x1119FA, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo initWithTimeout:logger:]', symObjAddr: 0x338, symBinAddr: 0x8034, symSize: 0x84 }
-  - { offset: 0x111A51, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo initWithFetcher:timeout:logger:]', symObjAddr: 0x3BC, symBinAddr: 0x80B8, symSize: 0xFC }
-  - { offset: 0x111AEF, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo log:]', symObjAddr: 0x4B8, symBinAddr: 0x81B4, symSize: 0xBC }
-  - { offset: 0x111B78, size: 0x8, addend: 0x0, symName: '___23-[WiFiNetworkInfo log:]_block_invoke', symObjAddr: 0x574, symBinAddr: 0x8270, symSize: 0x48 }
-  - { offset: 0x111BDE, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b, symObjAddr: 0x5BC, symBinAddr: 0x82B8, symSize: 0x34 }
-  - { offset: 0x111C07, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x5F0, symBinAddr: 0x82EC, symSize: 0x28 }
-  - { offset: 0x111C26, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo startUsingWiFi:]', symObjAddr: 0x618, symBinAddr: 0x8314, symSize: 0x8C }
-  - { offset: 0x111C79, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo stop]', symObjAddr: 0x6A4, symBinAddr: 0x83A0, symSize: 0x60 }
-  - { offset: 0x111CAC, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo networkChangedUsingWiFi:]', symObjAddr: 0x704, symBinAddr: 0x8400, symSize: 0x80 }
-  - { offset: 0x111CFF, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo isBSSIDPending]', symObjAddr: 0x784, symBinAddr: 0x8480, symSize: 0x58 }
-  - { offset: 0x111D46, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo waitForBSSID]', symObjAddr: 0x7DC, symBinAddr: 0x84D8, symSize: 0x5C }
-  - { offset: 0x111D85, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo networkIDWithBuilder:]', symObjAddr: 0x838, symBinAddr: 0x8534, symSize: 0x1EC }
-  - { offset: 0x111E66, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo beginNetworkUsingWiFiLocked:]', symObjAddr: 0xA24, symBinAddr: 0x8720, symSize: 0x80 }
-  - { offset: 0x111EA9, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo decideBSSIDLocked:]', symObjAddr: 0xAA4, symBinAddr: 0x87A0, symSize: 0x4C }
-  - { offset: 0x111EEC, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo waitForBSSIDLocked]', symObjAddr: 0xAF0, symBinAddr: 0x87EC, symSize: 0xEC }
-  - { offset: 0x111F3B, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo logTimeout]', symObjAddr: 0xBDC, symBinAddr: 0x88D8, symSize: 0x68 }
-  - { offset: 0x111F6F, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo fetchForGeneration:]', symObjAddr: 0xC44, symBinAddr: 0x8940, symSize: 0xF0 }
-  - { offset: 0x111FF1, size: 0x8, addend: 0x0, symName: '___38-[WiFiNetworkInfo fetchForGeneration:]_block_invoke', symObjAddr: 0xD34, symBinAddr: 0x8A30, symSize: 0x58 }
-  - { offset: 0x112062, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32w, symObjAddr: 0xD8C, symBinAddr: 0x8A88, symSize: 0xC }
-  - { offset: 0x11208B, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32w, symObjAddr: 0xD98, symBinAddr: 0x8A94, symSize: 0x8 }
-  - { offset: 0x1120AA, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo completeFetchForGeneration:bssid:fetchStart:]', symObjAddr: 0xDA0, symBinAddr: 0x8A9C, symSize: 0x17C }
-  - { offset: 0x112151, size: 0x8, addend: 0x0, symName: '-[WiFiNetworkInfo .cxx_destruct]', symObjAddr: 0xF1C, symBinAddr: 0x8C18, symSize: 0x60 }
-  - { offset: 0x1124A6, size: 0x8, addend: 0x0, symName: '+[Reachability(ReachabilityProtocol) reachabilityChangedNotification]', symObjAddr: 0x0, symBinAddr: 0x8C78, symSize: 0x10 }
-  - { offset: 0x112503, size: 0x8, addend: 0x0, symName: '+[Reachability(ReachabilityProtocol) reachabilityChangedNotification]', symObjAddr: 0x0, symBinAddr: 0x8C78, symSize: 0x10 }
-  - { offset: 0x112536, size: 0x8, addend: 0x0, symName: '-[Reachability(ReachabilityProtocol) reachabilityStatus]', symObjAddr: 0x10, symBinAddr: 0x8C88, symSize: 0x4C }
-  - { offset: 0x11257D, size: 0x8, addend: 0x0, symName: '-[Reachability(ReachabilityProtocol) reachabilityStatusDebugInfo]', symObjAddr: 0x5C, symBinAddr: 0x8CD4, symSize: 0x4 }
-  - { offset: 0x11264F, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer init]', symObjAddr: 0x0, symBinAddr: 0x8CD8, symSize: 0x54 }
-  - { offset: 0x11275E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer init]', symObjAddr: 0x0, symBinAddr: 0x8CD8, symSize: 0x54 }
-  - { offset: 0x112795, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer stringWithObject:]', symObjAddr: 0x54, symBinAddr: 0x8D2C, symSize: 0x5C }
-  - { offset: 0x1127EC, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer dataWithObject:]', symObjAddr: 0xB0, symBinAddr: 0x8D88, symSize: 0x1F8 }
-  - { offset: 0x112853, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer writer:appendBytes:length:]', symObjAddr: 0x2A8, symBinAddr: 0x8F80, symSize: 0x48 }
-  - { offset: 0x1128B2, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer maxDepth]', symObjAddr: 0x2F0, symBinAddr: 0x8FC8, symSize: 0x8 }
-  - { offset: 0x1128E9, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setMaxDepth:]', symObjAddr: 0x2F8, symBinAddr: 0x8FD0, symSize: 0x8 }
-  - { offset: 0x112926, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer error]', symObjAddr: 0x300, symBinAddr: 0x8FD8, symSize: 0x8 }
-  - { offset: 0x11295D, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setError:]', symObjAddr: 0x308, symBinAddr: 0x8FE0, symSize: 0x8 }
-  - { offset: 0x11299C, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer humanReadable]', symObjAddr: 0x310, symBinAddr: 0x8FE8, symSize: 0x8 }
-  - { offset: 0x1129D3, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setHumanReadable:]', symObjAddr: 0x318, symBinAddr: 0x8FF0, symSize: 0x8 }
-  - { offset: 0x112A0E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer sortKeys]', symObjAddr: 0x320, symBinAddr: 0x8FF8, symSize: 0x8 }
-  - { offset: 0x112A45, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setSortKeys:]', symObjAddr: 0x328, symBinAddr: 0x9000, symSize: 0x8 }
-  - { offset: 0x112A80, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer sortKeysComparator]', symObjAddr: 0x330, symBinAddr: 0x9008, symSize: 0x8 }
-  - { offset: 0x112AB7, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setSortKeysComparator:]', symObjAddr: 0x338, symBinAddr: 0x9010, symSize: 0x8 }
-  - { offset: 0x112AF6, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer acc]', symObjAddr: 0x340, symBinAddr: 0x9018, symSize: 0x8 }
-  - { offset: 0x112B2D, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setAcc:]', symObjAddr: 0x348, symBinAddr: 0x9020, symSize: 0xC }
-  - { offset: 0x112B6E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer .cxx_destruct]', symObjAddr: 0x354, symBinAddr: 0x902C, symSize: 0x3C }
-  - { offset: 0x112C9F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser setError:]', symObjAddr: 0x0, symBinAddr: 0x9068, symSize: 0x58 }
-  - { offset: 0x112DAB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser setError:]', symObjAddr: 0x0, symBinAddr: 0x9068, symSize: 0x58 }
-  - { offset: 0x112DEE, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser appendData:]', symObjAddr: 0x58, symBinAddr: 0x90C0, symSize: 0x9C }
-  - { offset: 0x112E31, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser skipWhitespace]', symObjAddr: 0xF4, symBinAddr: 0x915C, symSize: 0x78 }
-  - { offset: 0x112E64, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getUnichar:]', symObjAddr: 0x16C, symBinAddr: 0x91D4, symSize: 0x38 }
-  - { offset: 0x112EAB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser haveOneMoreCharacter]', symObjAddr: 0x1A4, symBinAddr: 0x920C, symSize: 0x8 }
-  - { offset: 0x112EE0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser haveRemainingCharacters:]', symObjAddr: 0x1AC, symBinAddr: 0x9214, symSize: 0x38 }
-  - { offset: 0x112F27, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser match:retval:token:length:]', symObjAddr: 0x1E4, symBinAddr: 0x924C, symSize: 0xD8 }
-  - { offset: 0x113016, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser decodeHexQuad:]', symObjAddr: 0x2BC, symBinAddr: 0x9324, symSize: 0x80 }
-  - { offset: 0x1130A9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getStringToken:length:]', symObjAddr: 0x33C, symBinAddr: 0x93A4, symSize: 0x280 }
-  - { offset: 0x11314E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getNumberToken:length:]', symObjAddr: 0x5BC, symBinAddr: 0x9624, symSize: 0x238 }
-  - { offset: 0x1131F0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getToken:length:]', symObjAddr: 0x7F4, symBinAddr: 0x985C, symSize: 0x21C }
-  - { offset: 0x11327D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser error]', symObjAddr: 0xA10, symBinAddr: 0x9A78, symSize: 0x8 }
-  - { offset: 0x1132B4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser .cxx_destruct]', symObjAddr: 0xA18, symBinAddr: 0x9A80, symSize: 0x30 }
-  - { offset: 0x113358, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel init]', symObjAddr: 0x0, symBinAddr: 0x9AB0, symSize: 0x54 }
-  - { offset: 0x113372, size: 0x8, addend: 0x0, symName: _PsiphonTunnelErrorDomain, symObjAddr: 0xADE0, symBinAddr: 0x1018AF8, symSize: 0x0 }
-  - { offset: 0x1133C0, size: 0x8, addend: 0x0, symName: _UseIPv6Synthesizer, symObjAddr: 0xB1E8, symBinAddr: 0x81C2BE, symSize: 0x0 }
-  - { offset: 0x1133E2, size: 0x8, addend: 0x0, symName: _UseHasIPv6RouteGetter, symObjAddr: 0xB1E9, symBinAddr: 0x81C2BF, symSize: 0x0 }
-  - { offset: 0x11341B, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel newPsiphonTunnel:]', symObjAddr: 0x5AC, symBinAddr: 0xA038, symSize: 0x114 }
-  - { offset: 0x113445, size: 0x8, addend: 0x0, symName: '_newPsiphonTunnel:.sharedInstance', symObjAddr: 0x2A580, symBinAddr: 0x132ECE0, symSize: 0x0 }
-  - { offset: 0x11345B, size: 0x8, addend: 0x0, symName: '_newPsiphonTunnel:.onceToken', symObjAddr: 0x2A588, symBinAddr: 0x132ECE8, symSize: 0x0 }
-  - { offset: 0x1136D3, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel generateSessionID:]', symObjAddr: 0x66EC, symBinAddr: 0x10090, symSize: 0x16C }
-  - { offset: 0x1137FE, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel init]', symObjAddr: 0x0, symBinAddr: 0x9AB0, symSize: 0x54 }
-  - { offset: 0x113835, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel initWithAppDelegate:]', symObjAddr: 0x54, symBinAddr: 0x9B04, symSize: 0x6C }
-  - { offset: 0x11387C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel initializeWithAppDelegate:]', symObjAddr: 0xC0, symBinAddr: 0x9B70, symSize: 0x24C }
-  - { offset: 0x113960, size: 0x8, addend: 0x0, symName: '___43-[PsiphonTunnel initializeWithAppDelegate:]_block_invoke', symObjAddr: 0x30C, symBinAddr: 0x9DBC, symSize: 0x48 }
-  - { offset: 0x1139AF, size: 0x8, addend: 0x0, symName: '___43-[PsiphonTunnel initializeWithAppDelegate:]_block_invoke.9', symObjAddr: 0x364, symBinAddr: 0x9E04, symSize: 0x48 }
-  - { offset: 0x1139FA, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel defaultDataRootDirectoryWithError:]', symObjAddr: 0x3C0, symBinAddr: 0x9E4C, symSize: 0x78 }
-  - { offset: 0x113A4D, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel homepageFilePath:]', symObjAddr: 0x438, symBinAddr: 0x9EC4, symSize: 0x7C }
-  - { offset: 0x113AB0, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel noticesFilePath:]', symObjAddr: 0x4B4, symBinAddr: 0x9F40, symSize: 0x7C }
-  - { offset: 0x113B13, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel olderNoticesFilePath:]', symObjAddr: 0x530, symBinAddr: 0x9FBC, symSize: 0x7C }
-  - { offset: 0x113BC4, size: 0x8, addend: 0x0, symName: '___34+[PsiphonTunnel newPsiphonTunnel:]_block_invoke', symObjAddr: 0x6C0, symBinAddr: 0xA14C, symSize: 0x3C }
-  - { offset: 0x113C13, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel start:]', symObjAddr: 0x6FC, symBinAddr: 0xA188, symSize: 0x100 }
-  - { offset: 0x113C7E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel reconnectWithConfig::]', symObjAddr: 0x7FC, symBinAddr: 0xA288, symSize: 0xB0 }
-  - { offset: 0x113D38, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stopAndReconnectWithCurrentSessionID]', symObjAddr: 0x8AC, symBinAddr: 0xA338, symSize: 0x48 }
-  - { offset: 0x113D70, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel start]', symObjAddr: 0x8F4, symBinAddr: 0xA380, symSize: 0x35C }
-  - { offset: 0x113E60, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xC50, symBinAddr: 0xA6DC, symSize: 0x10 }
-  - { offset: 0x113E85, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xC60, symBinAddr: 0xA6EC, symSize: 0x8 }
-  - { offset: 0x113EA4, size: 0x8, addend: 0x0, symName: '___22-[PsiphonTunnel start]_block_invoke', symObjAddr: 0xC68, symBinAddr: 0xA6F4, symSize: 0x84 }
-  - { offset: 0x113EF7, size: 0x8, addend: 0x0, symName: '___22-[PsiphonTunnel start]_block_invoke.33', symObjAddr: 0xD4C, symBinAddr: 0xA778, symSize: 0x58 }
-  - { offset: 0x113F4A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startPsiphonLibraryWithConfig:embeddedServerEntries:embeddedServerEntriesPath:usingNoticeFiles:]', symObjAddr: 0xDA4, symBinAddr: 0xA7D0, symSize: 0x1FC }
-  - { offset: 0x11407D, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startIfNeeded]', symObjAddr: 0xFA0, symBinAddr: 0xA9CC, symSize: 0x144 }
-  - { offset: 0x11412A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stop]', symObjAddr: 0x10E4, symBinAddr: 0xAB10, symSize: 0xE4 }
-  - { offset: 0x114175, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getConnectionState]', symObjAddr: 0x11C8, symBinAddr: 0xABF4, symSize: 0xC }
-  - { offset: 0x1141AD, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getNetworkReachabilityStatus:]', symObjAddr: 0x11D4, symBinAddr: 0xAC00, symSize: 0x3C }
-  - { offset: 0x114207, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getLocalSocksProxyPort]', symObjAddr: 0x1210, symBinAddr: 0xAC3C, symSize: 0xC }
-  - { offset: 0x11423F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getLocalHttpProxyPort]', symObjAddr: 0x121C, symBinAddr: 0xAC48, symSize: 0xC }
-  - { offset: 0x114277, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getPacketTunnelMTU]', symObjAddr: 0x1228, symBinAddr: 0xAC54, symSize: 0x4 }
-  - { offset: 0x1142AE, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getPacketTunnelMTU]', symObjAddr: 0x1228, symBinAddr: 0xAC54, symSize: 0x4 }
-  - { offset: 0x1142C5, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel dropPacketTunnelTraffic:]', symObjAddr: 0x122C, symBinAddr: 0xAC58, symSize: 0x8 }
-  - { offset: 0x11432B, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel appResumed]', symObjAddr: 0x1234, symBinAddr: 0xAC60, symSize: 0x4 }
-  - { offset: 0x11435E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel appResumed]', symObjAddr: 0x1234, symBinAddr: 0xAC60, symSize: 0x4 }
-  - { offset: 0x114371, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel importPushPayload:]', symObjAddr: 0x1238, symBinAddr: 0xAC64, symSize: 0x8 }
-  - { offset: 0x1143E4, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getAccessToken]', symObjAddr: 0x1240, symBinAddr: 0xAC6C, symSize: 0x4 }
-  - { offset: 0x11441B, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getAccessToken]', symObjAddr: 0x1240, symBinAddr: 0xAC6C, symSize: 0x4 }
-  - { offset: 0x114432, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel recordClientEvent:]', symObjAddr: 0x1244, symBinAddr: 0xAC70, symSize: 0x8 }
-  - { offset: 0x114498, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getBuildInfo]', symObjAddr: 0x124C, symBinAddr: 0xAC78, symSize: 0x4 }
-  - { offset: 0x1144CF, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getBuildInfo]', symObjAddr: 0x124C, symBinAddr: 0xAC78, symSize: 0x4 }
-  - { offset: 0x1144E6, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel writeRuntimeProfilesTo:withCPUSampleDurationSeconds:withBlockSampleDurationSeconds:]', symObjAddr: 0x1250, symBinAddr: 0xAC7C, symSize: 0x10 }
-  - { offset: 0x114575, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel libraryURLWithError:]', symObjAddr: 0x1260, symBinAddr: 0xAC8C, symSize: 0x134 }
-  - { offset: 0x1145ED, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getConfig:error:]', symObjAddr: 0x1394, symBinAddr: 0xADC0, symSize: 0x2D8 }
-  - { offset: 0x1146B7, size: 0x8, addend: 0x0, symName: '___33-[PsiphonTunnel getConfig:error:]_block_invoke', symObjAddr: 0x166C, symBinAddr: 0xB098, symSize: 0x58 }
-  - { offset: 0x11470A, size: 0x8, addend: 0x0, symName: '___33-[PsiphonTunnel getConfig:error:]_block_invoke_2', symObjAddr: 0x16C4, symBinAddr: 0xB0F0, symSize: 0x50 }
-  - { offset: 0x114779, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]', symObjAddr: 0x1714, symBinAddr: 0xB140, symSize: 0x120C }
-  - { offset: 0x114A7B, size: 0x8, addend: 0x0, symName: '___98+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]_block_invoke', symObjAddr: 0x2920, symBinAddr: 0xC34C, symSize: 0x5C }
-  - { offset: 0x114ADB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x297C, symBinAddr: 0xC3A8, symSize: 0x10 }
-  - { offset: 0x114B04, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r, symObjAddr: 0x298C, symBinAddr: 0xC3B8, symSize: 0xC }
-  - { offset: 0x114B23, size: 0x8, addend: 0x0, symName: '___98+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]_block_invoke.54', symObjAddr: 0x2998, symBinAddr: 0xC3C4, symSize: 0x140 }
-  - { offset: 0x114BA3, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel handlePsiphonNotice:]', symObjAddr: 0x2AD8, symBinAddr: 0xC504, symSize: 0x1D74 }
-  - { offset: 0x1151C7, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke', symObjAddr: 0x484C, symBinAddr: 0xE278, symSize: 0x5C }
-  - { offset: 0x115227, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2', symObjAddr: 0x48A8, symBinAddr: 0xE2D4, symSize: 0xB0 }
-  - { offset: 0x11528B, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.185', symObjAddr: 0x4958, symBinAddr: 0xE384, symSize: 0x34 }
-  - { offset: 0x1152CD, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.194', symObjAddr: 0x498C, symBinAddr: 0xE3B8, symSize: 0x3C }
-  - { offset: 0x115320, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x49C8, symBinAddr: 0xE3F4, symSize: 0x28 }
-  - { offset: 0x115349, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.203', symObjAddr: 0x4A18, symBinAddr: 0xE41C, symSize: 0x48 }
-  - { offset: 0x11539C, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.210', symObjAddr: 0x4A60, symBinAddr: 0xE464, symSize: 0x48 }
-  - { offset: 0x1153EF, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3', symObjAddr: 0x4AA8, symBinAddr: 0xE4AC, symSize: 0x3C }
-  - { offset: 0x115442, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_4', symObjAddr: 0x4AE4, symBinAddr: 0xE4E8, symSize: 0x3C }
-  - { offset: 0x115495, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_5', symObjAddr: 0x4B20, symBinAddr: 0xE524, symSize: 0x3C }
-  - { offset: 0x1154E8, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_6', symObjAddr: 0x4B5C, symBinAddr: 0xE560, symSize: 0x3C }
-  - { offset: 0x11553B, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_7', symObjAddr: 0x4B98, symBinAddr: 0xE59C, symSize: 0x3C }
-  - { offset: 0x11558E, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_8', symObjAddr: 0x4BD4, symBinAddr: 0xE5D8, symSize: 0x3C }
-  - { offset: 0x1155E1, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_9', symObjAddr: 0x4C10, symBinAddr: 0xE614, symSize: 0x3C }
-  - { offset: 0x115634, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_10', symObjAddr: 0x4C4C, symBinAddr: 0xE650, symSize: 0x3C }
-  - { offset: 0x115687, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_11', symObjAddr: 0x4C88, symBinAddr: 0xE68C, symSize: 0x3C }
-  - { offset: 0x1156DA, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_12', symObjAddr: 0x4CC4, symBinAddr: 0xE6C8, symSize: 0x3C }
-  - { offset: 0x11572D, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_13', symObjAddr: 0x4D00, symBinAddr: 0xE704, symSize: 0x60 }
-  - { offset: 0x115791, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.303', symObjAddr: 0x4DC0, symBinAddr: 0xE764, symSize: 0x3C }
-  - { offset: 0x1157E4, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.312', symObjAddr: 0x4DFC, symBinAddr: 0xE7A0, symSize: 0x3C }
-  - { offset: 0x115837, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3.323', symObjAddr: 0x4E38, symBinAddr: 0xE7DC, symSize: 0x60 }
-  - { offset: 0x11589B, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_4.338', symObjAddr: 0x4E98, symBinAddr: 0xE83C, symSize: 0x40 }
-  - { offset: 0x115910, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s, symObjAddr: 0x4ED8, symBinAddr: 0xE87C, symSize: 0x38 }
-  - { offset: 0x115939, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s, symObjAddr: 0x4F10, symBinAddr: 0xE8B4, symSize: 0x38 }
-  - { offset: 0x115958, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.347', symObjAddr: 0x4F48, symBinAddr: 0xE8EC, symSize: 0x3C }
-  - { offset: 0x1159AB, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.352', symObjAddr: 0x4F84, symBinAddr: 0xE928, symSize: 0x34 }
-  - { offset: 0x1159ED, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3.369', symObjAddr: 0x4FB8, symBinAddr: 0xE95C, symSize: 0x98 }
-  - { offset: 0x115A84, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s, symObjAddr: 0x5050, symBinAddr: 0xE9F4, symSize: 0x48 }
-  - { offset: 0x115AAD, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s, symObjAddr: 0x5098, symBinAddr: 0xEA3C, symSize: 0x48 }
-  - { offset: 0x115ACC, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.378', symObjAddr: 0x50E0, symBinAddr: 0xEA84, symSize: 0x3C }
-  - { offset: 0x115B1F, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.383', symObjAddr: 0x511C, symBinAddr: 0xEAC0, symSize: 0x34 }
-  - { offset: 0x115B61, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel logMessage:]', symObjAddr: 0x5150, symBinAddr: 0xEAF4, symSize: 0xAC }
-  - { offset: 0x115BE2, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel postDiagnosticMessage:withTimestamp:]', symObjAddr: 0x51FC, symBinAddr: 0xEBA0, symSize: 0xF4 }
-  - { offset: 0x115C55, size: 0x8, addend: 0x0, symName: '___53-[PsiphonTunnel postDiagnosticMessage:withTimestamp:]_block_invoke', symObjAddr: 0x52F0, symBinAddr: 0xEC94, symSize: 0x3C }
-  - { offset: 0x115CB9, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel bindToDevice:error:]', symObjAddr: 0x532C, symBinAddr: 0xECD0, symSize: 0xD4 }
-  - { offset: 0x115D0B, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getDNSServersAsString]', symObjAddr: 0x5400, symBinAddr: 0xEDA4, symSize: 0x3C }
-  - { offset: 0x115D43, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel hasNetworkConnectivity]', symObjAddr: 0x543C, symBinAddr: 0xEDE0, symSize: 0x44 }
-  - { offset: 0x115D88, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel iPv6Synthesize:]', symObjAddr: 0x5480, symBinAddr: 0xEE24, symSize: 0xC }
-  - { offset: 0x115DCB, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel hasIPv6Route]', symObjAddr: 0x548C, symBinAddr: 0xEE30, symSize: 0x8 }
-  - { offset: 0x115DFF, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getNetworkID]', symObjAddr: 0x5494, symBinAddr: 0xEE38, symSize: 0xE4 }
-  - { offset: 0x115E79, size: 0x8, addend: 0x0, symName: '___29-[PsiphonTunnel getNetworkID]_block_invoke', symObjAddr: 0x5578, symBinAddr: 0xEF1C, symSize: 0x4C }
-  - { offset: 0x115F23, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel networkIDWithStatus:wifiBSSID:warned:]', symObjAddr: 0x55C4, symBinAddr: 0xEF68, symSize: 0x14C }
-  - { offset: 0x116033, size: 0x8, addend: 0x0, symName: '___54-[PsiphonTunnel networkIDWithStatus:wifiBSSID:warned:]_block_invoke', symObjAddr: 0x5710, symBinAddr: 0xF0B4, symSize: 0xC }
-  - { offset: 0x116086, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel onAccessToken:]', symObjAddr: 0x571C, symBinAddr: 0xF0C0, symSize: 0xD0 }
-  - { offset: 0x1160F9, size: 0x8, addend: 0x0, symName: '___31-[PsiphonTunnel onAccessToken:]_block_invoke', symObjAddr: 0x57EC, symBinAddr: 0xF190, symSize: 0xC }
-  - { offset: 0x116148, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel notice:]', symObjAddr: 0x57F8, symBinAddr: 0xF19C, symSize: 0xA0 }
-  - { offset: 0x1161D6, size: 0x8, addend: 0x0, symName: '___24-[PsiphonTunnel notice:]_block_invoke', symObjAddr: 0x5898, symBinAddr: 0xF23C, symSize: 0x30 }
-  - { offset: 0x116249, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getSystemDNSServers]', symObjAddr: 0x58C8, symBinAddr: 0xF26C, symSize: 0x2F4 }
-  - { offset: 0x116820, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]', symObjAddr: 0x5BBC, symBinAddr: 0xF560, symSize: 0x218 }
-  - { offset: 0x1168AC, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke', symObjAddr: 0x5DD4, symBinAddr: 0xF778, symSize: 0x3C }
-  - { offset: 0x116910, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke.420', symObjAddr: 0x5E10, symBinAddr: 0xF7B4, symSize: 0x34 }
-  - { offset: 0x116952, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke_2', symObjAddr: 0x5E44, symBinAddr: 0xF7E8, symSize: 0x34 }
-  - { offset: 0x116994, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke_3', symObjAddr: 0x5E78, symBinAddr: 0xF81C, symSize: 0x34 }
-  - { offset: 0x1169D6, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel isLocalProxyAliveAtPort:]', symObjAddr: 0x5EAC, symBinAddr: 0xF850, symSize: 0x124 }
-  - { offset: 0x116BFF, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel isLocalProxyAliveAtUnixPath:]', symObjAddr: 0x5FD0, symBinAddr: 0xF974, symSize: 0xEC }
-  - { offset: 0x116D9D, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startInternetReachabilityMonitoring]', symObjAddr: 0x60BC, symBinAddr: 0xFA60, symSize: 0x74 }
-  - { offset: 0x116DD1, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stopInternetReachabilityMonitoring]', symObjAddr: 0x6130, symBinAddr: 0xFAD4, symSize: 0x58 }
-  - { offset: 0x116E05, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel internetReachabilityChanged:]', symObjAddr: 0x6188, symBinAddr: 0xFB2C, symSize: 0x238 }
-  - { offset: 0x116ED9, size: 0x8, addend: 0x0, symName: '___45-[PsiphonTunnel internetReachabilityChanged:]_block_invoke', symObjAddr: 0x63C0, symBinAddr: 0xFD64, symSize: 0x3C }
-  - { offset: 0x116F2C, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getDeviceRegion]', symObjAddr: 0x63FC, symBinAddr: 0xFDA0, symSize: 0x248 }
-  - { offset: 0x116FDC, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel rfc3339Formatter]', symObjAddr: 0x6644, symBinAddr: 0xFFE8, symSize: 0xA8 }
-  - { offset: 0x11704E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel tunneledAppDelegate]', symObjAddr: 0x6858, symBinAddr: 0x101FC, symSize: 0x18 }
-  - { offset: 0x117085, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel setTunneledAppDelegate:]', symObjAddr: 0x6870, symBinAddr: 0x10214, symSize: 0xC }
-  - { offset: 0x1170C6, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel sessionID]', symObjAddr: 0x687C, symBinAddr: 0x10220, symSize: 0xC }
-  - { offset: 0x1170FD, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel setSessionID:]', symObjAddr: 0x6888, symBinAddr: 0x1022C, symSize: 0x8 }
-  - { offset: 0x11713C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel .cxx_destruct]', symObjAddr: 0x6890, symBinAddr: 0x10234, symSize: 0x98 }
-  - { offset: 0x11716F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback init]', symObjAddr: 0x6928, symBinAddr: 0x102CC, symSize: 0x88 }
-  - { offset: 0x1171D1, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]', symObjAddr: 0x69B0, symBinAddr: 0x10354, symSize: 0x15C }
-  - { offset: 0x117277, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke', symObjAddr: 0x6B0C, symBinAddr: 0x104B0, symSize: 0x734 }
-  - { offset: 0x117541, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2', symObjAddr: 0x7240, symBinAddr: 0x10BE4, symSize: 0x160 }
-  - { offset: 0x11760F, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3', symObjAddr: 0x73A0, symBinAddr: 0x10D44, symSize: 0x10 }
-  - { offset: 0x11766F, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32w40w, symObjAddr: 0x73B0, symBinAddr: 0x10D54, symSize: 0x34 }
-  - { offset: 0x117698, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32w40w, symObjAddr: 0x73E4, symBinAddr: 0x10D88, symSize: 0x28 }
-  - { offset: 0x1176B7, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.601', symObjAddr: 0x740C, symBinAddr: 0x10DB0, symSize: 0xC }
-  - { offset: 0x117706, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.604', symObjAddr: 0x7418, symBinAddr: 0x10DBC, symSize: 0xC }
-  - { offset: 0x117755, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3.605', symObjAddr: 0x7424, symBinAddr: 0x10DC8, symSize: 0x19C }
-  - { offset: 0x117814, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_4', symObjAddr: 0x75C0, symBinAddr: 0x10F64, symSize: 0xC }
-  - { offset: 0x117863, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.609', symObjAddr: 0x75CC, symBinAddr: 0x10F70, symSize: 0x370 }
-  - { offset: 0x1179CD, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.610', symObjAddr: 0x793C, symBinAddr: 0x112E0, symSize: 0x5C }
-  - { offset: 0x117A2D, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3.611', symObjAddr: 0x7998, symBinAddr: 0x1133C, symSize: 0xB4 }
-  - { offset: 0x117AA8, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40r, symObjAddr: 0x7A4C, symBinAddr: 0x113F0, symSize: 0x3C }
-  - { offset: 0x117AD1, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.612', symObjAddr: 0x7A88, symBinAddr: 0x1142C, symSize: 0x10 }
-  - { offset: 0x117B31, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40w48w, symObjAddr: 0x7A98, symBinAddr: 0x1143C, symSize: 0x44 }
-  - { offset: 0x117B5A, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w48w, symObjAddr: 0x7ADC, symBinAddr: 0x11480, symSize: 0x30 }
-  - { offset: 0x117B79, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.614', symObjAddr: 0x7B0C, symBinAddr: 0x114B0, symSize: 0x144 }
-  - { offset: 0x117C58, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.615', symObjAddr: 0x7C50, symBinAddr: 0x115F4, symSize: 0x10 }
-  - { offset: 0x117CB8, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40w48w, symObjAddr: 0x7C60, symBinAddr: 0x11604, symSize: 0x3C }
-  - { offset: 0x117CE1, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.617', symObjAddr: 0x7C9C, symBinAddr: 0x11640, symSize: 0x3C }
-  - { offset: 0x117D50, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40w, symObjAddr: 0x7CD8, symBinAddr: 0x1167C, symSize: 0x30 }
-  - { offset: 0x117D79, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w, symObjAddr: 0x7D08, symBinAddr: 0x116AC, symSize: 0x28 }
-  - { offset: 0x117D98, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback stopSendFeedback]', symObjAddr: 0x7D30, symBinAddr: 0x116D4, symSize: 0x10 }
-  - { offset: 0x117DDA, size: 0x8, addend: 0x0, symName: '___41-[PsiphonTunnelFeedback stopSendFeedback]_block_invoke', symObjAddr: 0x7D40, symBinAddr: 0x116E4, symSize: 0x4 }
-  - { offset: 0x117E06, size: 0x8, addend: 0x0, symName: '___41-[PsiphonTunnelFeedback stopSendFeedback]_block_invoke', symObjAddr: 0x7D40, symBinAddr: 0x116E4, symSize: 0x4 }
-  - { offset: 0x117E1A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback .cxx_destruct]', symObjAddr: 0x7D44, symBinAddr: 0x116E8, symSize: 0x30 }
-  - { offset: 0x119F8D, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim initWithLogger:]', symObjAddr: 0x0, symBinAddr: 0x11718, symSize: 0x78 }
-  - { offset: 0x11A036, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim initWithLogger:]', symObjAddr: 0x0, symBinAddr: 0x11718, symSize: 0x78 }
-  - { offset: 0x11A07D, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim notice:]', symObjAddr: 0x78, symBinAddr: 0x11790, symSize: 0x18 }
-  - { offset: 0x11A0CA, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim .cxx_destruct]', symObjAddr: 0x90, symBinAddr: 0x117A8, symSize: 0xC }
-  - { offset: 0x11A179, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork initWithTunnelWholeDevice:logger:]', symObjAddr: 0x0, symBinAddr: 0x117B4, symSize: 0xA4 }
-  - { offset: 0x11A276, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork initWithTunnelWholeDevice:logger:]', symObjAddr: 0x0, symBinAddr: 0x117B4, symSize: 0xA4 }
-  - { offset: 0x11A2CD, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork logMessage:]', symObjAddr: 0xA4, symBinAddr: 0x11858, symSize: 0x18 }
-  - { offset: 0x11A31A, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork hasNetworkConnectivity]', symObjAddr: 0xBC, symBinAddr: 0x11870, symSize: 0x20 }
-  - { offset: 0x11A351, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork iPv6Synthesize:]', symObjAddr: 0xDC, symBinAddr: 0x11890, symSize: 0xC }
-  - { offset: 0x11A392, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork getNetworkID]', symObjAddr: 0xE8, symBinAddr: 0x1189C, symSize: 0xE8 }
-  - { offset: 0x11A3E9, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork hasIPv6Route]', symObjAddr: 0x1D0, symBinAddr: 0x11984, symSize: 0x8 }
-  - { offset: 0x11A41C, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork .cxx_destruct]', symObjAddr: 0x1D8, symBinAddr: 0x1198C, symSize: 0x30 }
-  - { offset: 0x11A4D9, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithHostName:]', symObjAddr: 0x0, symBinAddr: 0x119BC, symSize: 0x64 }
-  - { offset: 0x11A4F3, size: 0x8, addend: 0x0, symName: _kReachabilityChangedNotification, symObjAddr: 0x4B0, symBinAddr: 0x128B400, symSize: 0x0 }
-  - { offset: 0x11A54F, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithHostName:]', symObjAddr: 0x0, symBinAddr: 0x119BC, symSize: 0x64 }
-  - { offset: 0x11A618, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithAddress:]', symObjAddr: 0x64, symBinAddr: 0x11A20, symSize: 0x58 }
-  - { offset: 0x11A6C3, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityForInternetConnection]', symObjAddr: 0xBC, symBinAddr: 0x11A78, symSize: 0x60 }
-  - { offset: 0x11A709, size: 0x8, addend: 0x0, symName: '-[Reachability startNotifier]', symObjAddr: 0x11C, symBinAddr: 0x11AD8, symSize: 0x74 }
-  - { offset: 0x11A7EB, size: 0x8, addend: 0x0, symName: _ReachabilityCallback, symObjAddr: 0x190, symBinAddr: 0x11B4C, symSize: 0x5C }
-  - { offset: 0x11A83A, size: 0x8, addend: 0x0, symName: '-[Reachability stopNotifier]', symObjAddr: 0x1EC, symBinAddr: 0x11BA8, symSize: 0x44 }
-  - { offset: 0x11A8B2, size: 0x8, addend: 0x0, symName: '-[Reachability dealloc]', symObjAddr: 0x230, symBinAddr: 0x11BEC, symSize: 0x50 }
-  - { offset: 0x11A8F3, size: 0x8, addend: 0x0, symName: '-[Reachability networkStatusForFlags:]', symObjAddr: 0x280, symBinAddr: 0x11C3C, symSize: 0x38 }
-  - { offset: 0x11A944, size: 0x8, addend: 0x0, symName: '-[Reachability connectionRequired]', symObjAddr: 0x2B8, symBinAddr: 0x11C74, symSize: 0x34 }
-  - { offset: 0x11A9BE, size: 0x8, addend: 0x0, symName: '-[Reachability currentReachabilityStatus]', symObjAddr: 0x2EC, symBinAddr: 0x11CA8, symSize: 0x48 }
-  - { offset: 0x11AA2B, size: 0x8, addend: 0x0, symName: '-[Reachability currentReachabilityFlagsToString]', symObjAddr: 0x334, symBinAddr: 0x11CF0, symSize: 0xD8 }
-  - { offset: 0x11AB49, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x11DC8, symSize: 0x8 }
-  - { offset: 0x11AB57, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateStart sharedInstance]', symObjAddr: 0x38, symBinAddr: 0x11E00, symSize: 0x80 }
-  - { offset: 0x11AB81, size: 0x8, addend: 0x0, symName: _sharedInstance.state, symObjAddr: 0x64C8, symBinAddr: 0x132ECF0, symSize: 0x0 }
-  - { offset: 0x11ABCE, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateComplete sharedInstance]', symObjAddr: 0x1F4, symBinAddr: 0x11FBC, symSize: 0x80 }
-  - { offset: 0x11ABF8, size: 0x8, addend: 0x0, symName: _sharedInstance.state.18, symObjAddr: 0x64D0, symBinAddr: 0x132ECF8, symSize: 0x0 }
-  - { offset: 0x11AC1B, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateError sharedInstance]', symObjAddr: 0x288, symBinAddr: 0x12050, symSize: 0x80 }
-  - { offset: 0x11AC45, size: 0x8, addend: 0x0, symName: _sharedInstance.state.22, symObjAddr: 0x64D8, symBinAddr: 0x132ED00, symSize: 0x0 }
-  - { offset: 0x11AC68, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectStart sharedInstance]', symObjAddr: 0x324, symBinAddr: 0x120EC, symSize: 0x80 }
-  - { offset: 0x11AC92, size: 0x8, addend: 0x0, symName: _sharedInstance.state.26, symObjAddr: 0x64E0, symBinAddr: 0x132ED08, symSize: 0x0 }
-  - { offset: 0x11ACB5, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectGotKey sharedInstance]', symObjAddr: 0x428, symBinAddr: 0x121F0, symSize: 0x80 }
-  - { offset: 0x11ACDF, size: 0x8, addend: 0x0, symName: _sharedInstance.state.31, symObjAddr: 0x64E8, symBinAddr: 0x132ED10, symSize: 0x0 }
-  - { offset: 0x11AD02, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectSeparator sharedInstance]', symObjAddr: 0x518, symBinAddr: 0x122E0, symSize: 0x80 }
-  - { offset: 0x11AD2C, size: 0x8, addend: 0x0, symName: _sharedInstance.state.36, symObjAddr: 0x64F0, symBinAddr: 0x132ED18, symSize: 0x0 }
-  - { offset: 0x11AD4F, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectGotValue sharedInstance]', symObjAddr: 0x614, symBinAddr: 0x123DC, symSize: 0x80 }
-  - { offset: 0x11AD79, size: 0x8, addend: 0x0, symName: _sharedInstance.state.41, symObjAddr: 0x64F8, symBinAddr: 0x132ED20, symSize: 0x0 }
-  - { offset: 0x11AD9C, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectNeedKey sharedInstance]', symObjAddr: 0x708, symBinAddr: 0x124D0, symSize: 0x80 }
-  - { offset: 0x11ADC8, size: 0x8, addend: 0x0, symName: _sharedInstance.state.46, symObjAddr: 0x6500, symBinAddr: 0x132ED28, symSize: 0x0 }
-  - { offset: 0x11ADEB, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayStart sharedInstance]', symObjAddr: 0x804, symBinAddr: 0x125CC, symSize: 0x80 }
-  - { offset: 0x11AE17, size: 0x8, addend: 0x0, symName: _sharedInstance.state.50, symObjAddr: 0x6508, symBinAddr: 0x132ED30, symSize: 0x0 }
-  - { offset: 0x11AE3A, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayGotValue sharedInstance]', symObjAddr: 0x904, symBinAddr: 0x126CC, symSize: 0x80 }
-  - { offset: 0x11AE66, size: 0x8, addend: 0x0, symName: _sharedInstance.state.55, symObjAddr: 0x6510, symBinAddr: 0x132ED38, symSize: 0x0 }
-  - { offset: 0x11AE89, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayNeedValue sharedInstance]', symObjAddr: 0xA04, symBinAddr: 0x127CC, symSize: 0x80 }
-  - { offset: 0x11AEB5, size: 0x8, addend: 0x0, symName: _sharedInstance.state.60, symObjAddr: 0x6518, symBinAddr: 0x132ED40, symSize: 0x0 }
-  - { offset: 0x11B03C, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x11DC8, symSize: 0x8 }
-  - { offset: 0x11B06F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parser:shouldAcceptToken:]', symObjAddr: 0x8, symBinAddr: 0x11DD0, symSize: 0x8 }
-  - { offset: 0x11B0BA, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parserShouldReturn:]', symObjAddr: 0x10, symBinAddr: 0x11DD8, symSize: 0x8 }
-  - { offset: 0x11B0F9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parser:shouldTransitionTo:]', symObjAddr: 0x18, symBinAddr: 0x11DE0, symSize: 0x4 }
-  - { offset: 0x11B140, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState needKey]', symObjAddr: 0x1C, symBinAddr: 0x11DE4, symSize: 0x8 }
-  - { offset: 0x11B173, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState name]', symObjAddr: 0x24, symBinAddr: 0x11DEC, symSize: 0xC }
-  - { offset: 0x11B1A6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState isError]', symObjAddr: 0x30, symBinAddr: 0x11DF8, symSize: 0x8 }
-  - { offset: 0x11B1D9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart parser:shouldAcceptToken:]', symObjAddr: 0xB8, symBinAddr: 0x11E80, symSize: 0x10 }
-  - { offset: 0x11B226, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart parser:shouldTransitionTo:]', symObjAddr: 0xC8, symBinAddr: 0x11E90, symSize: 0x120 }
-  - { offset: 0x11B285, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart name]', symObjAddr: 0x1E8, symBinAddr: 0x11FB0, symSize: 0xC }
-  - { offset: 0x11B2B8, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateComplete name]', symObjAddr: 0x274, symBinAddr: 0x1203C, symSize: 0xC }
-  - { offset: 0x11B2EB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateComplete parserShouldReturn:]', symObjAddr: 0x280, symBinAddr: 0x12048, symSize: 0x8 }
-  - { offset: 0x11B32A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError name]', symObjAddr: 0x308, symBinAddr: 0x120D0, symSize: 0xC }
-  - { offset: 0x11B35D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError parserShouldReturn:]', symObjAddr: 0x314, symBinAddr: 0x120DC, symSize: 0x8 }
-  - { offset: 0x11B39C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError isError]', symObjAddr: 0x31C, symBinAddr: 0x120E4, symSize: 0x8 }
-  - { offset: 0x11B3CF, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart name]', symObjAddr: 0x3A4, symBinAddr: 0x1216C, symSize: 0xC }
-  - { offset: 0x11B402, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart parser:shouldAcceptToken:]', symObjAddr: 0x3B0, symBinAddr: 0x12178, symSize: 0x18 }
-  - { offset: 0x11B44F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart parser:shouldTransitionTo:]', symObjAddr: 0x3C8, symBinAddr: 0x12190, symSize: 0x58 }
-  - { offset: 0x11B49A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart needKey]', symObjAddr: 0x420, symBinAddr: 0x121E8, symSize: 0x8 }
-  - { offset: 0x11B4CD, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey name]', symObjAddr: 0x4A8, symBinAddr: 0x12270, symSize: 0xC }
-  - { offset: 0x11B500, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey parser:shouldAcceptToken:]', symObjAddr: 0x4B4, symBinAddr: 0x1227C, symSize: 0xC }
-  - { offset: 0x11B54D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey parser:shouldTransitionTo:]', symObjAddr: 0x4C0, symBinAddr: 0x12288, symSize: 0x58 }
-  - { offset: 0x11B598, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator name]', symObjAddr: 0x598, symBinAddr: 0x12360, symSize: 0xC }
-  - { offset: 0x11B5CB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator parser:shouldAcceptToken:]', symObjAddr: 0x5A4, symBinAddr: 0x1236C, symSize: 0x18 }
-  - { offset: 0x11B618, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator parser:shouldTransitionTo:]', symObjAddr: 0x5BC, symBinAddr: 0x12384, symSize: 0x58 }
-  - { offset: 0x11B663, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue name]', symObjAddr: 0x694, symBinAddr: 0x1245C, symSize: 0xC }
-  - { offset: 0x11B696, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue parser:shouldAcceptToken:]', symObjAddr: 0x6A0, symBinAddr: 0x12468, symSize: 0x10 }
-  - { offset: 0x11B6E3, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue parser:shouldTransitionTo:]', symObjAddr: 0x6B0, symBinAddr: 0x12478, symSize: 0x58 }
-  - { offset: 0x11B72E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey name]', symObjAddr: 0x788, symBinAddr: 0x12550, symSize: 0xC }
-  - { offset: 0x11B762, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey parser:shouldAcceptToken:]', symObjAddr: 0x794, symBinAddr: 0x1255C, symSize: 0x10 }
-  - { offset: 0x11B7B2, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey parser:shouldTransitionTo:]', symObjAddr: 0x7A4, symBinAddr: 0x1256C, symSize: 0x58 }
-  - { offset: 0x11B800, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey needKey]', symObjAddr: 0x7FC, symBinAddr: 0x125C4, symSize: 0x8 }
-  - { offset: 0x11B834, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart name]', symObjAddr: 0x884, symBinAddr: 0x1264C, symSize: 0xC }
-  - { offset: 0x11B868, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart parser:shouldAcceptToken:]', symObjAddr: 0x890, symBinAddr: 0x12658, symSize: 0x1C }
-  - { offset: 0x11B8B8, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart parser:shouldTransitionTo:]', symObjAddr: 0x8AC, symBinAddr: 0x12674, symSize: 0x58 }
-  - { offset: 0x11B906, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue name]', symObjAddr: 0x984, symBinAddr: 0x1274C, symSize: 0xC }
-  - { offset: 0x11B93A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue parser:shouldAcceptToken:]', symObjAddr: 0x990, symBinAddr: 0x12758, symSize: 0x10 }
-  - { offset: 0x11B98A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue parser:shouldTransitionTo:]', symObjAddr: 0x9A0, symBinAddr: 0x12768, symSize: 0x64 }
-  - { offset: 0x11B9DC, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue name]', symObjAddr: 0xA84, symBinAddr: 0x1284C, symSize: 0xC }
-  - { offset: 0x11BA10, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue parser:shouldAcceptToken:]', symObjAddr: 0xA90, symBinAddr: 0x12858, symSize: 0x1C }
-  - { offset: 0x11BA60, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue parser:shouldTransitionTo:]', symObjAddr: 0xAAC, symBinAddr: 0x12874, symSize: 0x58 }
-  - { offset: 0x11BBC9, size: 0x8, addend: 0x0, symName: '+[Backups excludeFileFromBackup:err:]', symObjAddr: 0x0, symBinAddr: 0x128CC, symSize: 0x90 }
-  - { offset: 0x11BBD7, size: 0x8, addend: 0x0, symName: '+[Backups excludeFileFromBackup:err:]', symObjAddr: 0x0, symBinAddr: 0x128CC, symSize: 0x90 }
-  - { offset: 0x11BCAE, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:]', symObjAddr: 0x0, symBinAddr: 0x1295C, symSize: 0x64 }
-  - { offset: 0x11BCBC, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:]', symObjAddr: 0x0, symBinAddr: 0x1295C, symSize: 0x64 }
-  - { offset: 0x11BCE6, size: 0x8, addend: 0x0, symName: '_countryCodeForTimeZoneName:.countryCodes', symObjAddr: 0xC0A8, symBinAddr: 0x132ED48, symSize: 0x0 }
-  - { offset: 0x11BCFC, size: 0x8, addend: 0x0, symName: '_countryCodeForTimeZoneName:.onceToken', symObjAddr: 0xC0B0, symBinAddr: 0x132ED50, symSize: 0x0 }
-  - { offset: 0x11BD8E, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:].cold.1', symObjAddr: 0x27E4, symBinAddr: 0x8170EC, symSize: 0x14 }
-  - { offset: 0x11BDAA, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:].cold.1', symObjAddr: 0x27E4, symBinAddr: 0x8170EC, symSize: 0x14 }
-  - { offset: 0x11BDBC, size: 0x8, addend: 0x0, symName: '___50+[IANATimeZoneCountry countryCodeForTimeZoneName:]_block_invoke', symObjAddr: 0x64, symBinAddr: 0x129C0, symSize: 0x2780 }
-  - { offset: 0x11BEBA, size: 0x8, addend: 0x0, symName: '+[Redactor errorDescription:]', symObjAddr: 0x0, symBinAddr: 0x15140, symSize: 0x124 }
-  - { offset: 0x11BECF, size: 0x8, addend: 0x0, symName: '+[Redactor errorDescription:]', symObjAddr: 0x0, symBinAddr: 0x15140, symSize: 0x124 }
+  - { offset: 0x10947F, size: 0x8, addend: 0x0, symName: _PsiphonTunnelVersionString, symObjAddr: 0x0, symBinAddr: 0x825C18, symSize: 0x0 }
+  - { offset: 0x1094B4, size: 0x8, addend: 0x0, symName: _PsiphonTunnelVersionNumber, symObjAddr: 0x38, symBinAddr: 0x825C50, symSize: 0x0 }
+  - { offset: 0x1094F1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser init]', symObjAddr: 0x0, symBinAddr: 0x1400, symSize: 0xB4 }
+  - { offset: 0x1094FF, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser parse:]', symObjAddr: 0x490, symBinAddr: 0x1890, symSize: 0x578 }
+  - { offset: 0x1097B0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser init]', symObjAddr: 0x0, symBinAddr: 0x1400, symSize: 0xB4 }
+  - { offset: 0x1097E7, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser tokenName:]', symObjAddr: 0xB4, symBinAddr: 0x14B4, symSize: 0x28 }
+  - { offset: 0x109828, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleObjectStart]', symObjAddr: 0xDC, symBinAddr: 0x14DC, symSize: 0x88 }
+  - { offset: 0x10985B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleObjectEnd:]', symObjAddr: 0x164, symBinAddr: 0x1564, symSize: 0x8C }
+  - { offset: 0x10989E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleArrayStart]', symObjAddr: 0x1F0, symBinAddr: 0x15F0, symSize: 0x88 }
+  - { offset: 0x1098D1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleArrayEnd:]', symObjAddr: 0x278, symBinAddr: 0x1678, symSize: 0x8C }
+  - { offset: 0x109914, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser handleTokenNotExpectedHere:]', symObjAddr: 0x304, symBinAddr: 0x1704, symSize: 0x18C }
+  - { offset: 0x109A03, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser decodeHexQuad:]', symObjAddr: 0xA08, symBinAddr: 0x1E08, symSize: 0x6C }
+  - { offset: 0x109A89, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser decodeStringToken:length:]', symObjAddr: 0xA74, symBinAddr: 0x1E74, symSize: 0x2A8 }
+  - { offset: 0x109B40, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser stop]', symObjAddr: 0xD1C, symBinAddr: 0x211C, symSize: 0xC }
+  - { offset: 0x109B72, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser state]', symObjAddr: 0xD28, symBinAddr: 0x2128, symSize: 0x18 }
+  - { offset: 0x109BA9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser setState:]', symObjAddr: 0xD40, symBinAddr: 0x2140, symSize: 0xC }
+  - { offset: 0x109BEA, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser delegate]', symObjAddr: 0xD4C, symBinAddr: 0x214C, symSize: 0x18 }
+  - { offset: 0x109C21, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser setDelegate:]', symObjAddr: 0xD64, symBinAddr: 0x2164, symSize: 0xC }
+  - { offset: 0x109C62, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParser .cxx_destruct]', symObjAddr: 0xD70, symBinAddr: 0x2170, symSize: 0x40 }
+  - { offset: 0x109D0E, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriter initialize]', symObjAddr: 0x0, symBinAddr: 0x21B0, symSize: 0xC0 }
+  - { offset: 0x109D36, size: 0x8, addend: 0x0, symName: _kTrue, symObjAddr: 0x6EE8, symBinAddr: 0x1351DB0, symSize: 0x0 }
+  - { offset: 0x109D51, size: 0x8, addend: 0x0, symName: _kFalse, symObjAddr: 0x6EF0, symBinAddr: 0x1351DB8, symSize: 0x0 }
+  - { offset: 0x109D67, size: 0x8, addend: 0x0, symName: _kPositiveInfinity, symObjAddr: 0x6ED8, symBinAddr: 0x1351DA0, symSize: 0x0 }
+  - { offset: 0x109D7D, size: 0x8, addend: 0x0, symName: _kNegativeInfinity, symObjAddr: 0x6EE0, symBinAddr: 0x1351DA8, symSize: 0x0 }
+  - { offset: 0x109EFE, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriter initialize]', symObjAddr: 0x0, symBinAddr: 0x21B0, symSize: 0xC0 }
+  - { offset: 0x109F2D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter init]', symObjAddr: 0xC0, symBinAddr: 0x2270, symSize: 0xC4 }
+  - { offset: 0x109F64, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter appendBytes:length:]', symObjAddr: 0x184, symBinAddr: 0x2334, symSize: 0x4C }
+  - { offset: 0x109FB7, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObject:]', symObjAddr: 0x1D0, symBinAddr: 0x2380, symSize: 0x248 }
+  - { offset: 0x10A025, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArray:]', symObjAddr: 0x418, symBinAddr: 0x25C8, symSize: 0x140 }
+  - { offset: 0x10A083, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObjectOpen]', symObjAddr: 0x558, symBinAddr: 0x2708, symSize: 0x170 }
+  - { offset: 0x10A0BA, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeObjectClose]', symObjAddr: 0x6C8, symBinAddr: 0x2878, symSize: 0xEC }
+  - { offset: 0x10A101, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArrayOpen]', symObjAddr: 0x7B4, symBinAddr: 0x2964, symSize: 0x170 }
+  - { offset: 0x10A138, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeArrayClose]', symObjAddr: 0x924, symBinAddr: 0x2AD4, symSize: 0x11C }
+  - { offset: 0x10A17F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNull]', symObjAddr: 0xA40, symBinAddr: 0x2BF0, symSize: 0x100 }
+  - { offset: 0x10A1B6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeBool:]', symObjAddr: 0xB40, symBinAddr: 0x2CF0, symSize: 0x124 }
+  - { offset: 0x10A1FD, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeValue:]', symObjAddr: 0xC64, symBinAddr: 0x2E14, symSize: 0x1AC }
+  - { offset: 0x10A268, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeString:]', symObjAddr: 0xE10, symBinAddr: 0x2FC0, symSize: 0x40C }
+  - { offset: 0x10A37C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNumber:]', symObjAddr: 0x121C, symBinAddr: 0x33CC, symSize: 0x280 }
+  - { offset: 0x10A3A1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeString:].cold.1', symObjAddr: 0x1594, symBinAddr: 0x821084, symSize: 0x38 }
+  - { offset: 0x10A3D0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter writeNumber:]', symObjAddr: 0x121C, symBinAddr: 0x33CC, symSize: 0x280 }
+  - { offset: 0x10A44B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter state]', symObjAddr: 0x149C, symBinAddr: 0x364C, symSize: 0x18 }
+  - { offset: 0x10A482, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setState:]', symObjAddr: 0x14B4, symBinAddr: 0x3664, symSize: 0xC }
+  - { offset: 0x10A4C3, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter stateStack]', symObjAddr: 0x14C0, symBinAddr: 0x3670, symSize: 0x8 }
+  - { offset: 0x10A4FA, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter delegate]', symObjAddr: 0x14C8, symBinAddr: 0x3678, symSize: 0x18 }
+  - { offset: 0x10A531, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setDelegate:]', symObjAddr: 0x14E0, symBinAddr: 0x3690, symSize: 0xC }
+  - { offset: 0x10A572, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter maxDepth]', symObjAddr: 0x14EC, symBinAddr: 0x369C, symSize: 0x8 }
+  - { offset: 0x10A5A9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setMaxDepth:]', symObjAddr: 0x14F4, symBinAddr: 0x36A4, symSize: 0x8 }
+  - { offset: 0x10A5E6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter humanReadable]', symObjAddr: 0x14FC, symBinAddr: 0x36AC, symSize: 0x8 }
+  - { offset: 0x10A61D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setHumanReadable:]', symObjAddr: 0x1504, symBinAddr: 0x36B4, symSize: 0x8 }
+  - { offset: 0x10A658, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter sortKeys]', symObjAddr: 0x150C, symBinAddr: 0x36BC, symSize: 0x8 }
+  - { offset: 0x10A68F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setSortKeys:]', symObjAddr: 0x1514, symBinAddr: 0x36C4, symSize: 0x8 }
+  - { offset: 0x10A6CA, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter sortKeysComparator]', symObjAddr: 0x151C, symBinAddr: 0x36CC, symSize: 0x8 }
+  - { offset: 0x10A701, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setSortKeysComparator:]', symObjAddr: 0x1524, symBinAddr: 0x36D4, symSize: 0x8 }
+  - { offset: 0x10A740, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter error]', symObjAddr: 0x152C, symBinAddr: 0x36DC, symSize: 0x8 }
+  - { offset: 0x10A777, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter setError:]', symObjAddr: 0x1534, symBinAddr: 0x36E4, symSize: 0x8 }
+  - { offset: 0x10A7B6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriter .cxx_destruct]', symObjAddr: 0x153C, symBinAddr: 0x36EC, symSize: 0x58 }
+  - { offset: 0x10A868, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim initWithHandler:]', symObjAddr: 0x0, symBinAddr: 0x3744, symSize: 0x78 }
+  - { offset: 0x10A911, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim initWithHandler:]', symObjAddr: 0x0, symBinAddr: 0x3744, symSize: 0x78 }
+  - { offset: 0x10A958, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim sendFeedbackCompleted:]', symObjAddr: 0x78, symBinAddr: 0x37BC, symSize: 0x18 }
+  - { offset: 0x10A9A5, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderFeedbackHandlerShim .cxx_destruct]', symObjAddr: 0x90, symBinAddr: 0x37D4, symSize: 0xC }
+  - { offset: 0x10AAD4, size: 0x8, addend: 0x0, symName: '+[PsiphonClientPlatform getClientPlatform]', symObjAddr: 0x0, symBinAddr: 0x37E0, symSize: 0x304 }
+  - { offset: 0x10AAE2, size: 0x8, addend: 0x0, symName: '+[PsiphonClientPlatform getClientPlatform]', symObjAddr: 0x0, symBinAddr: 0x37E0, symSize: 0x304 }
+  - { offset: 0x10AC31, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x3AE4, symSize: 0x8 }
+  - { offset: 0x10AC4D, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectStart sharedInstance]', symObjAddr: 0xDC, symBinAddr: 0x3BC0, symSize: 0x80 }
+  - { offset: 0x10AC77, size: 0x8, addend: 0x0, symName: _sharedInstance.state, symObjAddr: 0x4228, symBinAddr: 0x1351DC0, symSize: 0x0 }
+  - { offset: 0x10ACC4, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectKey sharedInstance]', symObjAddr: 0x1D8, symBinAddr: 0x3CBC, symSize: 0x80 }
+  - { offset: 0x10ACEE, size: 0x8, addend: 0x0, symName: _sharedInstance.state.11, symObjAddr: 0x4230, symBinAddr: 0x1351DC8, symSize: 0x0 }
+  - { offset: 0x10AD11, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateObjectValue sharedInstance]', symObjAddr: 0x26C, symBinAddr: 0x3D50, symSize: 0x80 }
+  - { offset: 0x10AD3B, size: 0x8, addend: 0x0, symName: _sharedInstance.state.14, symObjAddr: 0x4238, symBinAddr: 0x1351DD0, symSize: 0x0 }
+  - { offset: 0x10AD5E, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateArrayStart sharedInstance]', symObjAddr: 0x36C, symBinAddr: 0x3E50, symSize: 0x80 }
+  - { offset: 0x10AD88, size: 0x8, addend: 0x0, symName: _sharedInstance.state.19, symObjAddr: 0x4240, symBinAddr: 0x1351DD8, symSize: 0x0 }
+  - { offset: 0x10ADAB, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateArrayValue sharedInstance]', symObjAddr: 0x444, symBinAddr: 0x3F28, symSize: 0x80 }
+  - { offset: 0x10ADD5, size: 0x8, addend: 0x0, symName: _sharedInstance.state.22, symObjAddr: 0x4248, symBinAddr: 0x1351DE0, symSize: 0x0 }
+  - { offset: 0x10ADF8, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateStart sharedInstance]', symObjAddr: 0x4D8, symBinAddr: 0x3FBC, symSize: 0x80 }
+  - { offset: 0x10AE22, size: 0x8, addend: 0x0, symName: _sharedInstance.state.24, symObjAddr: 0x4250, symBinAddr: 0x1351DE8, symSize: 0x0 }
+  - { offset: 0x10AE45, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateComplete sharedInstance]', symObjAddr: 0x5B4, symBinAddr: 0x4098, symSize: 0x80 }
+  - { offset: 0x10AE6F, size: 0x8, addend: 0x0, symName: _sharedInstance.state.27, symObjAddr: 0x4258, symBinAddr: 0x1351DF0, symSize: 0x0 }
+  - { offset: 0x10AE92, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterStateError sharedInstance]', symObjAddr: 0x658, symBinAddr: 0x413C, symSize: 0x80 }
+  - { offset: 0x10AEBC, size: 0x8, addend: 0x0, symName: _sharedInstance.state.31, symObjAddr: 0x4260, symBinAddr: 0x1351DF8, symSize: 0x0 }
+  - { offset: 0x10AF6F, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamWriterState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0x3AE4, symSize: 0x8 }
+  - { offset: 0x10AFA2, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState isInvalidState:]', symObjAddr: 0x8, symBinAddr: 0x3AEC, symSize: 0x8 }
+  - { offset: 0x10AFE1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState appendSeparator:]', symObjAddr: 0x10, symBinAddr: 0x3AF4, symSize: 0x4 }
+  - { offset: 0x10B01C, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState expectingKey:]', symObjAddr: 0x14, symBinAddr: 0x3AF8, symSize: 0x8 }
+  - { offset: 0x10B05B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState transitionState:]', symObjAddr: 0x1C, symBinAddr: 0x3B00, symSize: 0x4 }
+  - { offset: 0x10B096, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterState appendWhitespace:]', symObjAddr: 0x20, symBinAddr: 0x3B04, symSize: 0xBC }
+  - { offset: 0x10B0F4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectStart transitionState:]', symObjAddr: 0x15C, symBinAddr: 0x3C40, symSize: 0x58 }
+  - { offset: 0x10B133, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectStart expectingKey:]', symObjAddr: 0x1B4, symBinAddr: 0x3C98, symSize: 0x24 }
+  - { offset: 0x10B176, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectKey appendSeparator:]', symObjAddr: 0x258, symBinAddr: 0x3D3C, symSize: 0x14 }
+  - { offset: 0x10B1B5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue appendSeparator:]', symObjAddr: 0x2EC, symBinAddr: 0x3DD0, symSize: 0x14 }
+  - { offset: 0x10B1F4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue transitionState:]', symObjAddr: 0x300, symBinAddr: 0x3DE4, symSize: 0x58 }
+  - { offset: 0x10B233, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateObjectValue appendWhitespace:]', symObjAddr: 0x358, symBinAddr: 0x3E3C, symSize: 0x14 }
+  - { offset: 0x10B272, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateArrayStart transitionState:]', symObjAddr: 0x3EC, symBinAddr: 0x3ED0, symSize: 0x58 }
+  - { offset: 0x10B2B1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateArrayValue appendSeparator:]', symObjAddr: 0x4C4, symBinAddr: 0x3FA8, symSize: 0x14 }
+  - { offset: 0x10B2F0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateStart transitionState:]', symObjAddr: 0x558, symBinAddr: 0x403C, symSize: 0x58 }
+  - { offset: 0x10B32F, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateStart appendSeparator:]', symObjAddr: 0x5B0, symBinAddr: 0x4094, symSize: 0x4 }
+  - { offset: 0x10B36A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamWriterStateComplete isInvalidState:]', symObjAddr: 0x634, symBinAddr: 0x4118, symSize: 0x24 }
+  - { offset: 0x10B502, size: 0x8, addend: 0x0, symName: '+[IPv6Synthesizer IPv4ToIPv6:]', symObjAddr: 0x0, symBinAddr: 0x41BC, symSize: 0x64 }
+  - { offset: 0x10B511, size: 0x8, addend: 0x0, symName: '+[IPv6Synthesizer IPv4ToIPv6:]', symObjAddr: 0x0, symBinAddr: 0x41BC, symSize: 0x64 }
+  - { offset: 0x10B642, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser init]', symObjAddr: 0x0, symBinAddr: 0x4220, symSize: 0x14 }
+  - { offset: 0x10B92F, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser init]', symObjAddr: 0x0, symBinAddr: 0x4220, symSize: 0x14 }
+  - { offset: 0x10B962, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser multiRootParserWithBlock:errorHandler:]', symObjAddr: 0x14, symBinAddr: 0x4234, symSize: 0x10 }
+  - { offset: 0x10B9B5, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser unwrapRootArrayParserWithBlock:errorHandler:]', symObjAddr: 0x24, symBinAddr: 0x4244, symSize: 0x10 }
+  - { offset: 0x10BA08, size: 0x8, addend: 0x0, symName: '+[SBJson4Parser parserWithBlock:allowMultiRoot:unwrapRootArray:errorHandler:]', symObjAddr: 0x34, symBinAddr: 0x4254, symSize: 0x8C }
+  - { offset: 0x10BA7F, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser initWithBlock:processBlock:multiRoot:unwrapRootArray:maxDepth:errorHandler:]', symObjAddr: 0xC0, symBinAddr: 0x42E0, symSize: 0x1A8 }
+  - { offset: 0x10BB16, size: 0x8, addend: 0x0, symName: '___92-[SBJson4Parser initWithBlock:processBlock:multiRoot:unwrapRootArray:maxDepth:errorHandler:]_block_invoke', symObjAddr: 0x268, symBinAddr: 0x4488, symSize: 0x28 }
+  - { offset: 0x10BB6B, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser pop]', symObjAddr: 0x290, symBinAddr: 0x44B0, symSize: 0xC8 }
+  - { offset: 0x10BBAE, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFound:isValue:]', symObjAddr: 0x358, symBinAddr: 0x4578, symSize: 0x188 }
+  - { offset: 0x10BC5D, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectStart]', symObjAddr: 0x4E0, symBinAddr: 0x4700, symSize: 0x7C }
+  - { offset: 0x10BC90, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectKey:]', symObjAddr: 0x55C, symBinAddr: 0x477C, symSize: 0x8 }
+  - { offset: 0x10BCD1, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundObjectEnd]', symObjAddr: 0x564, symBinAddr: 0x4784, symSize: 0x50 }
+  - { offset: 0x10BD14, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundArrayStart]', symObjAddr: 0x5B4, symBinAddr: 0x47D4, symSize: 0x90 }
+  - { offset: 0x10BD47, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundArrayEnd]', symObjAddr: 0x644, symBinAddr: 0x4864, symSize: 0x6C }
+  - { offset: 0x10BD99, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser maxDepthError]', symObjAddr: 0x6B0, symBinAddr: 0x48D0, symSize: 0x110 }
+  - { offset: 0x10BDF7, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundBoolean:]', symObjAddr: 0x7C0, symBinAddr: 0x49E0, symSize: 0x48 }
+  - { offset: 0x10BE3A, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundNull]', symObjAddr: 0x808, symBinAddr: 0x4A28, symSize: 0x48 }
+  - { offset: 0x10BE6D, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundNumber:]', symObjAddr: 0x850, symBinAddr: 0x4A70, symSize: 0x8 }
+  - { offset: 0x10BEAC, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundString:]', symObjAddr: 0x858, symBinAddr: 0x4A78, symSize: 0x8 }
+  - { offset: 0x10BEEB, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserFoundError:]', symObjAddr: 0x860, symBinAddr: 0x4A80, symSize: 0x10 }
+  - { offset: 0x10BF43, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser addToPath]', symObjAddr: 0x870, symBinAddr: 0x4A90, symSize: 0x100 }
+  - { offset: 0x10BF77, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser pathString]', symObjAddr: 0x970, symBinAddr: 0x4B90, symSize: 0x138 }
+  - { offset: 0x10BFE0, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parserShouldSupportManyDocuments]', symObjAddr: 0xAA8, symBinAddr: 0x4CC8, symSize: 0x8 }
+  - { offset: 0x10C018, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser parse:]', symObjAddr: 0xAB0, symBinAddr: 0x4CD0, symSize: 0x8 }
+  - { offset: 0x10C05F, size: 0x8, addend: 0x0, symName: '-[SBJson4Parser .cxx_destruct]', symObjAddr: 0xAB8, symBinAddr: 0x4CD8, symSize: 0x84 }
+  - { offset: 0x10C17D, size: 0x8, addend: 0x0, symName: _getIPv6ForIPv4, symObjAddr: 0x0, symBinAddr: 0x4D5C, symSize: 0xB4 }
+  - { offset: 0x10C19C, size: 0x8, addend: 0x0, symName: _getIPv6ForIPv4, symObjAddr: 0x0, symBinAddr: 0x4D5C, symSize: 0xB4 }
+  - { offset: 0x10C3A8, size: 0x8, addend: 0x0, symName: '+[NetworkID getNetworkIDWithReachability:andCurrentNetworkStatus:tunnelWholeDevice:warning:]', symObjAddr: 0x0, symBinAddr: 0x4E10, symSize: 0x5C8 }
+  - { offset: 0x10C43E, size: 0x8, addend: 0x0, symName: '+[NetworkID getNetworkIDWithReachability:andCurrentNetworkStatus:tunnelWholeDevice:warning:]', symObjAddr: 0x0, symBinAddr: 0x4E10, symSize: 0x5C8 }
+  - { offset: 0x10C740, size: 0x8, addend: 0x0, symName: '+[JailbreakCheck isDeviceJailbroken]', symObjAddr: 0x0, symBinAddr: 0x53D8, symSize: 0x8 }
+  - { offset: 0x10C74E, size: 0x8, addend: 0x0, symName: '+[JailbreakCheck isDeviceJailbroken]', symObjAddr: 0x0, symBinAddr: 0x53D8, symSize: 0x8 }
+  - { offset: 0x10C7E1, size: 0x8, addend: 0x0, symName: '-[NetworkPathState initWithNetworkReachability:path:defaultActiveInterfaceName:]', symObjAddr: 0x0, symBinAddr: 0x53E0, symSize: 0xAC }
+  - { offset: 0x10C9EE, size: 0x8, addend: 0x0, symName: '-[NetworkPathState initWithNetworkReachability:path:defaultActiveInterfaceName:]', symObjAddr: 0x0, symBinAddr: 0x53E0, symSize: 0xAC }
+  - { offset: 0x10CA55, size: 0x8, addend: 0x0, symName: '-[NetworkPathState status]', symObjAddr: 0xAC, symBinAddr: 0x548C, symSize: 0x8 }
+  - { offset: 0x10CA8C, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setStatus:]', symObjAddr: 0xB4, symBinAddr: 0x5494, symSize: 0x8 }
+  - { offset: 0x10CAC9, size: 0x8, addend: 0x0, symName: '-[NetworkPathState path]', symObjAddr: 0xBC, symBinAddr: 0x549C, symSize: 0x8 }
+  - { offset: 0x10CB00, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setPath:]', symObjAddr: 0xC4, symBinAddr: 0x54A4, symSize: 0xC }
+  - { offset: 0x10CB41, size: 0x8, addend: 0x0, symName: '-[NetworkPathState defaultActiveInterfaceName]', symObjAddr: 0xD0, symBinAddr: 0x54B0, symSize: 0x8 }
+  - { offset: 0x10CB78, size: 0x8, addend: 0x0, symName: '-[NetworkPathState setDefaultActiveInterfaceName:]', symObjAddr: 0xD8, symBinAddr: 0x54B8, symSize: 0xC }
+  - { offset: 0x10CBB9, size: 0x8, addend: 0x0, symName: '-[NetworkPathState .cxx_destruct]', symObjAddr: 0xE4, symBinAddr: 0x54C4, symSize: 0x30 }
+  - { offset: 0x10CBEC, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification initWithReachabilityStatus:curDefaultActiveInterfaceName:prevDefaultActiveInterfaceName:]', symObjAddr: 0x114, symBinAddr: 0x54F4, symSize: 0xAC }
+  - { offset: 0x10CC53, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification reachabilityStatus]', symObjAddr: 0x1C0, symBinAddr: 0x55A0, symSize: 0x8 }
+  - { offset: 0x10CC8A, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setReachabilityStatus:]', symObjAddr: 0x1C8, symBinAddr: 0x55A8, symSize: 0x8 }
+  - { offset: 0x10CCC7, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification curDefaultActiveInterfaceName]', symObjAddr: 0x1D0, symBinAddr: 0x55B0, symSize: 0x8 }
+  - { offset: 0x10CCFE, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setCurDefaultActiveInterfaceName:]', symObjAddr: 0x1D8, symBinAddr: 0x55B8, symSize: 0xC }
+  - { offset: 0x10CD3F, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification prevDefaultActiveInterfaceName]', symObjAddr: 0x1E4, symBinAddr: 0x55C4, symSize: 0x8 }
+  - { offset: 0x10CD76, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification setPrevDefaultActiveInterfaceName:]', symObjAddr: 0x1EC, symBinAddr: 0x55CC, symSize: 0xC }
+  - { offset: 0x10CDB7, size: 0x8, addend: 0x0, symName: '-[ReachabilityChangedNotification .cxx_destruct]', symObjAddr: 0x1F8, symBinAddr: 0x55D8, symSize: 0x30 }
+  - { offset: 0x10CDEA, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor initialize]', symObjAddr: 0x228, symBinAddr: 0x5608, symSize: 0x8C }
+  - { offset: 0x10CE69, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor init]', symObjAddr: 0x2B4, symBinAddr: 0x5694, symSize: 0x50 }
+  - { offset: 0x10CEA0, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor initWithLogger:]', symObjAddr: 0x304, symBinAddr: 0x56E4, symSize: 0x80 }
+  - { offset: 0x10CEE7, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor log:]', symObjAddr: 0x384, symBinAddr: 0x5764, symSize: 0x18 }
+  - { offset: 0x10CF34, size: 0x8, addend: 0x0, symName: _nw_path_interface_type, symObjAddr: 0x39C, symBinAddr: 0x577C, symSize: 0x7C }
+  - { offset: 0x10CFE7, size: 0x8, addend: 0x0, symName: _nw_interface_type_network_reachability, symObjAddr: 0x418, symBinAddr: 0x57F8, symSize: 0x14 }
+  - { offset: 0x10D006, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor start]', symObjAddr: 0x42C, symBinAddr: 0x580C, symSize: 0x12C }
+  - { offset: 0x10D14F, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0x558, symBinAddr: 0x5938, symSize: 0x10 }
+  - { offset: 0x10D174, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0x568, symBinAddr: 0x5948, symSize: 0x8 }
+  - { offset: 0x10D193, size: 0x8, addend: 0x0, symName: '___28-[DefaultRouteMonitor start]_block_invoke', symObjAddr: 0x570, symBinAddr: 0x5950, symSize: 0x88 }
+  - { offset: 0x10D231, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40r, symObjAddr: 0x5F8, symBinAddr: 0x59D8, symSize: 0x34 }
+  - { offset: 0x10D25A, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40r, symObjAddr: 0x62C, symBinAddr: 0x5A0C, symSize: 0x2C }
+  - { offset: 0x10D279, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor stop]', symObjAddr: 0x658, symBinAddr: 0x5A38, symSize: 0x5C }
+  - { offset: 0x10D2D4, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]', symObjAddr: 0x6B4, symBinAddr: 0x5A94, symSize: 0x504 }
+  - { offset: 0x10D481, size: 0x8, addend: 0x0, symName: _pathUpdateIsRedundant, symObjAddr: 0xBB8, symBinAddr: 0x5F98, symSize: 0x114 }
+  - { offset: 0x10D5CC, size: 0x8, addend: 0x0, symName: '___58-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]_block_invoke', symObjAddr: 0xCCC, symBinAddr: 0x60AC, symSize: 0x118 }
+  - { offset: 0x10D6EB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s, symObjAddr: 0xDE4, symBinAddr: 0x61C4, symSize: 0x30 }
+  - { offset: 0x10D714, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0xE14, symBinAddr: 0x61F4, symSize: 0x30 }
+  - { offset: 0x10D733, size: 0x8, addend: 0x0, symName: '___58-[DefaultRouteMonitor pathUpdateHandler:emitNotification:]_block_invoke.67', symObjAddr: 0xE44, symBinAddr: 0x6224, symSize: 0x70 }
+  - { offset: 0x10D771, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0xEB4, symBinAddr: 0x6294, symSize: 0x8 }
+  - { offset: 0x10D798, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0xEBC, symBinAddr: 0x629C, symSize: 0x8 }
+  - { offset: 0x10D7B7, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathDebugInfo:]', symObjAddr: 0xEC4, symBinAddr: 0x62A4, symSize: 0x1A4 }
+  - { offset: 0x10D967, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor reachabilityChangedNotification]', symObjAddr: 0x1068, symBinAddr: 0x6448, symSize: 0xC }
+  - { offset: 0x10D99B, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor startNotifier]', symObjAddr: 0x1074, symBinAddr: 0x6454, symSize: 0x34 }
+  - { offset: 0x10D9D3, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor stopNotifier]', symObjAddr: 0x10A8, symBinAddr: 0x6488, symSize: 0x2C }
+  - { offset: 0x10DA07, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor reachabilityStatus]', symObjAddr: 0x10D4, symBinAddr: 0x64B4, symSize: 0x3C }
+  - { offset: 0x10DA3F, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor reachabilityStatusDebugInfo]', symObjAddr: 0x1110, symBinAddr: 0x64F0, symSize: 0x74 }
+  - { offset: 0x10DA77, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor interfaceTypeToString:]', symObjAddr: 0x1184, symBinAddr: 0x6564, symSize: 0x24 }
+  - { offset: 0x10DABA, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathStatusToString:]', symObjAddr: 0x11A8, symBinAddr: 0x6588, symSize: 0x24 }
+  - { offset: 0x10DAFD, size: 0x8, addend: 0x0, symName: '+[DefaultRouteMonitor pathInterfaces:withType:]', symObjAddr: 0x11CC, symBinAddr: 0x65AC, symSize: 0xA4 }
+  - { offset: 0x10DB81, size: 0x8, addend: 0x0, symName: '___47+[DefaultRouteMonitor pathInterfaces:withType:]_block_invoke', symObjAddr: 0x1270, symBinAddr: 0x6650, symSize: 0x50 }
+  - { offset: 0x10DBF3, size: 0x8, addend: 0x0, symName: _interfaceIsEqual, symObjAddr: 0x12C0, symBinAddr: 0x66A0, symSize: 0xB0 }
+  - { offset: 0x10DCFB, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor pathState]', symObjAddr: 0x1370, symBinAddr: 0x6750, symSize: 0xC }
+  - { offset: 0x10DD32, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor setPathState:]', symObjAddr: 0x137C, symBinAddr: 0x675C, symSize: 0x8 }
+  - { offset: 0x10DD71, size: 0x8, addend: 0x0, symName: '-[DefaultRouteMonitor .cxx_destruct]', symObjAddr: 0x1384, symBinAddr: 0x6764, symSize: 0x54 }
+  - { offset: 0x10E0E9, size: 0x8, addend: 0x0, symName: _NetworkInterfaceFormatIPv6Prefix, symObjAddr: 0x0, symBinAddr: 0x67B8, symSize: 0x40 }
+  - { offset: 0x10E173, size: 0x8, addend: 0x0, symName: _NetworkInterfaceFormatIPv6Prefix, symObjAddr: 0x0, symBinAddr: 0x67B8, symSize: 0x40 }
+  - { offset: 0x10E1BE, size: 0x8, addend: 0x0, symName: _NetworkInterfaceSelectAddress, symObjAddr: 0x40, symBinAddr: 0x67F8, symSize: 0x14C }
+  - { offset: 0x10E346, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getInterfaceAddress:error:]', symObjAddr: 0x18C, symBinAddr: 0x6944, symSize: 0x248 }
+  - { offset: 0x10E59A, size: 0x8, addend: 0x0, symName: '+[NetworkInterface activeInterfaces:]', symObjAddr: 0x3D4, symBinAddr: 0x6B8C, symSize: 0x1AC }
+  - { offset: 0x10E67D, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterface:currentNetworkStatus:]', symObjAddr: 0x580, symBinAddr: 0x6D38, symSize: 0x268 }
+  - { offset: 0x10E716, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterfaceWithPathState:andCurrentNetworkStatus:error:]', symObjAddr: 0x7E8, symBinAddr: 0x6FA0, symSize: 0x148 }
+  - { offset: 0x10E785, size: 0x8, addend: 0x0, symName: '+[NetworkInterface getActiveInterfaceAddressWithPathState:andCurrentNetworkStatus:error:]', symObjAddr: 0x930, symBinAddr: 0x70E8, symSize: 0x364 }
+  - { offset: 0x10E9B6, size: 0x8, addend: 0x0, symName: '+[Reachability(ReachabilityProtocol) reachabilityChangedNotification]', symObjAddr: 0x0, symBinAddr: 0x744C, symSize: 0x10 }
+  - { offset: 0x10EA13, size: 0x8, addend: 0x0, symName: '+[Reachability(ReachabilityProtocol) reachabilityChangedNotification]', symObjAddr: 0x0, symBinAddr: 0x744C, symSize: 0x10 }
+  - { offset: 0x10EA46, size: 0x8, addend: 0x0, symName: '-[Reachability(ReachabilityProtocol) reachabilityStatus]', symObjAddr: 0x10, symBinAddr: 0x745C, symSize: 0x4C }
+  - { offset: 0x10EA8D, size: 0x8, addend: 0x0, symName: '-[Reachability(ReachabilityProtocol) reachabilityStatusDebugInfo]', symObjAddr: 0x5C, symBinAddr: 0x74A8, symSize: 0x4 }
+  - { offset: 0x10EB5F, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer init]', symObjAddr: 0x0, symBinAddr: 0x74AC, symSize: 0x54 }
+  - { offset: 0x10EC6E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer init]', symObjAddr: 0x0, symBinAddr: 0x74AC, symSize: 0x54 }
+  - { offset: 0x10ECA5, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer stringWithObject:]', symObjAddr: 0x54, symBinAddr: 0x7500, symSize: 0x5C }
+  - { offset: 0x10ECFC, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer dataWithObject:]', symObjAddr: 0xB0, symBinAddr: 0x755C, symSize: 0x1F8 }
+  - { offset: 0x10ED63, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer writer:appendBytes:length:]', symObjAddr: 0x2A8, symBinAddr: 0x7754, symSize: 0x48 }
+  - { offset: 0x10EDC2, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer maxDepth]', symObjAddr: 0x2F0, symBinAddr: 0x779C, symSize: 0x8 }
+  - { offset: 0x10EDF9, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setMaxDepth:]', symObjAddr: 0x2F8, symBinAddr: 0x77A4, symSize: 0x8 }
+  - { offset: 0x10EE36, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer error]', symObjAddr: 0x300, symBinAddr: 0x77AC, symSize: 0x8 }
+  - { offset: 0x10EE6D, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setError:]', symObjAddr: 0x308, symBinAddr: 0x77B4, symSize: 0x8 }
+  - { offset: 0x10EEAC, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer humanReadable]', symObjAddr: 0x310, symBinAddr: 0x77BC, symSize: 0x8 }
+  - { offset: 0x10EEE3, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setHumanReadable:]', symObjAddr: 0x318, symBinAddr: 0x77C4, symSize: 0x8 }
+  - { offset: 0x10EF1E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer sortKeys]', symObjAddr: 0x320, symBinAddr: 0x77CC, symSize: 0x8 }
+  - { offset: 0x10EF55, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setSortKeys:]', symObjAddr: 0x328, symBinAddr: 0x77D4, symSize: 0x8 }
+  - { offset: 0x10EF90, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer sortKeysComparator]', symObjAddr: 0x330, symBinAddr: 0x77DC, symSize: 0x8 }
+  - { offset: 0x10EFC7, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setSortKeysComparator:]', symObjAddr: 0x338, symBinAddr: 0x77E4, symSize: 0x8 }
+  - { offset: 0x10F006, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer acc]', symObjAddr: 0x340, symBinAddr: 0x77EC, symSize: 0x8 }
+  - { offset: 0x10F03D, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer setAcc:]', symObjAddr: 0x348, symBinAddr: 0x77F4, symSize: 0xC }
+  - { offset: 0x10F07E, size: 0x8, addend: 0x0, symName: '-[SBJson4Writer .cxx_destruct]', symObjAddr: 0x354, symBinAddr: 0x7800, symSize: 0x3C }
+  - { offset: 0x10F1AF, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser setError:]', symObjAddr: 0x0, symBinAddr: 0x783C, symSize: 0x58 }
+  - { offset: 0x10F2BB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser setError:]', symObjAddr: 0x0, symBinAddr: 0x783C, symSize: 0x58 }
+  - { offset: 0x10F2FE, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser appendData:]', symObjAddr: 0x58, symBinAddr: 0x7894, symSize: 0x9C }
+  - { offset: 0x10F341, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser skipWhitespace]', symObjAddr: 0xF4, symBinAddr: 0x7930, symSize: 0x78 }
+  - { offset: 0x10F374, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getUnichar:]', symObjAddr: 0x16C, symBinAddr: 0x79A8, symSize: 0x38 }
+  - { offset: 0x10F3BB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser haveOneMoreCharacter]', symObjAddr: 0x1A4, symBinAddr: 0x79E0, symSize: 0x8 }
+  - { offset: 0x10F3F0, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser haveRemainingCharacters:]', symObjAddr: 0x1AC, symBinAddr: 0x79E8, symSize: 0x38 }
+  - { offset: 0x10F437, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser match:retval:token:length:]', symObjAddr: 0x1E4, symBinAddr: 0x7A20, symSize: 0xD8 }
+  - { offset: 0x10F526, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser decodeHexQuad:]', symObjAddr: 0x2BC, symBinAddr: 0x7AF8, symSize: 0x80 }
+  - { offset: 0x10F5B9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getStringToken:length:]', symObjAddr: 0x33C, symBinAddr: 0x7B78, symSize: 0x280 }
+  - { offset: 0x10F65E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getNumberToken:length:]', symObjAddr: 0x5BC, symBinAddr: 0x7DF8, symSize: 0x238 }
+  - { offset: 0x10F700, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser getToken:length:]', symObjAddr: 0x7F4, symBinAddr: 0x8030, symSize: 0x21C }
+  - { offset: 0x10F78D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser error]', symObjAddr: 0xA10, symBinAddr: 0x824C, symSize: 0x8 }
+  - { offset: 0x10F7C4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamTokeniser .cxx_destruct]', symObjAddr: 0xA18, symBinAddr: 0x8254, symSize: 0x30 }
+  - { offset: 0x10F868, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel init]', symObjAddr: 0x0, symBinAddr: 0x8284, symSize: 0x54 }
+  - { offset: 0x10F882, size: 0x8, addend: 0x0, symName: _PsiphonTunnelErrorDomain, symObjAddr: 0xA1A0, symBinAddr: 0x102C9A8, symSize: 0x0 }
+  - { offset: 0x10F8D0, size: 0x8, addend: 0x0, symName: _UseIPv6Synthesizer, symObjAddr: 0xA578, symBinAddr: 0x825D76, symSize: 0x0 }
+  - { offset: 0x10F8F2, size: 0x8, addend: 0x0, symName: _UseHasIPv6RouteGetter, symObjAddr: 0xA579, symBinAddr: 0x825D77, symSize: 0x0 }
+  - { offset: 0x10F90A, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel newPsiphonTunnel:]', symObjAddr: 0x470, symBinAddr: 0x86E4, symSize: 0x114 }
+  - { offset: 0x10F934, size: 0x8, addend: 0x0, symName: '_newPsiphonTunnel:.sharedInstance', symObjAddr: 0x28688, symBinAddr: 0x1351E00, symSize: 0x0 }
+  - { offset: 0x10F94A, size: 0x8, addend: 0x0, symName: '_newPsiphonTunnel:.onceToken', symObjAddr: 0x28690, symBinAddr: 0x1351E08, symSize: 0x0 }
+  - { offset: 0x10FB9E, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel generateSessionID:]', symObjAddr: 0x5FE4, symBinAddr: 0xE198, symSize: 0x16C }
+  - { offset: 0x10FCC9, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel init]', symObjAddr: 0x0, symBinAddr: 0x8284, symSize: 0x54 }
+  - { offset: 0x10FD00, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel initWithAppDelegate:]', symObjAddr: 0x54, symBinAddr: 0x82D8, symSize: 0x6C }
+  - { offset: 0x10FD47, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel initializeWithAppDelegate:]', symObjAddr: 0xC0, symBinAddr: 0x8344, symSize: 0x16C }
+  - { offset: 0x10FE14, size: 0x8, addend: 0x0, symName: '___43-[PsiphonTunnel initializeWithAppDelegate:]_block_invoke', symObjAddr: 0x22C, symBinAddr: 0x84B0, symSize: 0x48 }
+  - { offset: 0x10FE63, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel defaultDataRootDirectoryWithError:]', symObjAddr: 0x284, symBinAddr: 0x84F8, symSize: 0x78 }
+  - { offset: 0x10FEB6, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel homepageFilePath:]', symObjAddr: 0x2FC, symBinAddr: 0x8570, symSize: 0x7C }
+  - { offset: 0x10FF19, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel noticesFilePath:]', symObjAddr: 0x378, symBinAddr: 0x85EC, symSize: 0x7C }
+  - { offset: 0x10FF7C, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel olderNoticesFilePath:]', symObjAddr: 0x3F4, symBinAddr: 0x8668, symSize: 0x7C }
+  - { offset: 0x11002D, size: 0x8, addend: 0x0, symName: '___34+[PsiphonTunnel newPsiphonTunnel:]_block_invoke', symObjAddr: 0x584, symBinAddr: 0x87F8, symSize: 0x3C }
+  - { offset: 0x11007C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel start:]', symObjAddr: 0x5C0, symBinAddr: 0x8834, symSize: 0x100 }
+  - { offset: 0x1100E3, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel reconnectWithConfig::]', symObjAddr: 0x6C0, symBinAddr: 0x8934, symSize: 0xB0 }
+  - { offset: 0x11019D, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stopAndReconnectWithCurrentSessionID]', symObjAddr: 0x770, symBinAddr: 0x89E4, symSize: 0x48 }
+  - { offset: 0x1101D5, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel start]', symObjAddr: 0x7B8, symBinAddr: 0x8A2C, symSize: 0x338 }
+  - { offset: 0x1102B4, size: 0x8, addend: 0x0, symName: ___Block_byref_object_copy_, symObjAddr: 0xAF0, symBinAddr: 0x8D64, symSize: 0x10 }
+  - { offset: 0x1102D9, size: 0x8, addend: 0x0, symName: ___Block_byref_object_dispose_, symObjAddr: 0xB00, symBinAddr: 0x8D74, symSize: 0x8 }
+  - { offset: 0x1102F8, size: 0x8, addend: 0x0, symName: '___22-[PsiphonTunnel start]_block_invoke', symObjAddr: 0xB08, symBinAddr: 0x8D7C, symSize: 0x84 }
+  - { offset: 0x11034B, size: 0x8, addend: 0x0, symName: '___22-[PsiphonTunnel start]_block_invoke.31', symObjAddr: 0xBEC, symBinAddr: 0x8E00, symSize: 0x58 }
+  - { offset: 0x11039E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startPsiphonLibraryWithConfig:embeddedServerEntries:embeddedServerEntriesPath:usingNoticeFiles:]', symObjAddr: 0xC44, symBinAddr: 0x8E58, symSize: 0x1FC }
+  - { offset: 0x1104D1, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startIfNeeded]', symObjAddr: 0xE40, symBinAddr: 0x9054, symSize: 0x144 }
+  - { offset: 0x11057E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stop]', symObjAddr: 0xF84, symBinAddr: 0x9198, symSize: 0xDC }
+  - { offset: 0x1105C9, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getConnectionState]', symObjAddr: 0x1060, symBinAddr: 0x9274, symSize: 0xC }
+  - { offset: 0x110601, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getNetworkReachabilityStatus:]', symObjAddr: 0x106C, symBinAddr: 0x9280, symSize: 0x3C }
+  - { offset: 0x11065B, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getLocalSocksProxyPort]', symObjAddr: 0x10A8, symBinAddr: 0x92BC, symSize: 0xC }
+  - { offset: 0x110693, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getLocalHttpProxyPort]', symObjAddr: 0x10B4, symBinAddr: 0x92C8, symSize: 0xC }
+  - { offset: 0x1106CB, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getPacketTunnelMTU]', symObjAddr: 0x10C0, symBinAddr: 0x92D4, symSize: 0x4 }
+  - { offset: 0x110702, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getPacketTunnelMTU]', symObjAddr: 0x10C0, symBinAddr: 0x92D4, symSize: 0x4 }
+  - { offset: 0x110719, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel dropPacketTunnelTraffic:]', symObjAddr: 0x10C4, symBinAddr: 0x92D8, symSize: 0x8 }
+  - { offset: 0x11077F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel appResumed]', symObjAddr: 0x10CC, symBinAddr: 0x92E0, symSize: 0x4 }
+  - { offset: 0x1107B2, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel appResumed]', symObjAddr: 0x10CC, symBinAddr: 0x92E0, symSize: 0x4 }
+  - { offset: 0x1107C5, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel importPushPayload:]', symObjAddr: 0x10D0, symBinAddr: 0x92E4, symSize: 0x8 }
+  - { offset: 0x110838, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getAccessToken]', symObjAddr: 0x10D8, symBinAddr: 0x92EC, symSize: 0x4 }
+  - { offset: 0x11086F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getAccessToken]', symObjAddr: 0x10D8, symBinAddr: 0x92EC, symSize: 0x4 }
+  - { offset: 0x110886, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel recordClientEvent:]', symObjAddr: 0x10DC, symBinAddr: 0x92F0, symSize: 0x8 }
+  - { offset: 0x1108EC, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getBuildInfo]', symObjAddr: 0x10E4, symBinAddr: 0x92F8, symSize: 0x4 }
+  - { offset: 0x110923, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getBuildInfo]', symObjAddr: 0x10E4, symBinAddr: 0x92F8, symSize: 0x4 }
+  - { offset: 0x11093A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel writeRuntimeProfilesTo:withCPUSampleDurationSeconds:withBlockSampleDurationSeconds:]', symObjAddr: 0x10E8, symBinAddr: 0x92FC, symSize: 0x10 }
+  - { offset: 0x1109C9, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel libraryURLWithError:]', symObjAddr: 0x10F8, symBinAddr: 0x930C, symSize: 0x134 }
+  - { offset: 0x110A41, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getConfig:error:]', symObjAddr: 0x122C, symBinAddr: 0x9440, symSize: 0x2D8 }
+  - { offset: 0x110B0B, size: 0x8, addend: 0x0, symName: '___33-[PsiphonTunnel getConfig:error:]_block_invoke', symObjAddr: 0x1504, symBinAddr: 0x9718, symSize: 0x58 }
+  - { offset: 0x110B5E, size: 0x8, addend: 0x0, symName: '___33-[PsiphonTunnel getConfig:error:]_block_invoke_2', symObjAddr: 0x155C, symBinAddr: 0x9770, symSize: 0x50 }
+  - { offset: 0x110BCD, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32w, symObjAddr: 0x15AC, symBinAddr: 0x97C0, symSize: 0xC }
+  - { offset: 0x110BF6, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32w, symObjAddr: 0x15B8, symBinAddr: 0x97CC, symSize: 0x8 }
+  - { offset: 0x110C15, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]', symObjAddr: 0x15C0, symBinAddr: 0x97D4, symSize: 0xDB0 }
+  - { offset: 0x110E77, size: 0x8, addend: 0x0, symName: '___98+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]_block_invoke', symObjAddr: 0x2370, symBinAddr: 0xA584, symSize: 0x5C }
+  - { offset: 0x110ED7, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32r, symObjAddr: 0x23CC, symBinAddr: 0xA5E0, symSize: 0x10 }
+  - { offset: 0x110F00, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32r, symObjAddr: 0x23DC, symBinAddr: 0xA5F0, symSize: 0xC }
+  - { offset: 0x110F1F, size: 0x8, addend: 0x0, symName: '___98+[PsiphonTunnel buildPsiphonConfig:tunnelWholeDevice:usingNoticeFiles:sessionID:logMessage:error:]_block_invoke.52', symObjAddr: 0x23E8, symBinAddr: 0xA5FC, symSize: 0x140 }
+  - { offset: 0x110F9F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel handlePsiphonNotice:]', symObjAddr: 0x2528, symBinAddr: 0xA73C, symSize: 0x1D74 }
+  - { offset: 0x1115C3, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke', symObjAddr: 0x429C, symBinAddr: 0xC4B0, symSize: 0x5C }
+  - { offset: 0x111623, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2', symObjAddr: 0x42F8, symBinAddr: 0xC50C, symSize: 0xB0 }
+  - { offset: 0x111687, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.151', symObjAddr: 0x43A8, symBinAddr: 0xC5BC, symSize: 0x34 }
+  - { offset: 0x1116C9, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.160', symObjAddr: 0x43DC, symBinAddr: 0xC5F0, symSize: 0x3C }
+  - { offset: 0x11171C, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x4418, symBinAddr: 0xC62C, symSize: 0x28 }
+  - { offset: 0x111745, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x4440, symBinAddr: 0xC654, symSize: 0x28 }
+  - { offset: 0x111764, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.169', symObjAddr: 0x4468, symBinAddr: 0xC67C, symSize: 0x48 }
+  - { offset: 0x1117B7, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.176', symObjAddr: 0x44B0, symBinAddr: 0xC6C4, symSize: 0x48 }
+  - { offset: 0x11180A, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3', symObjAddr: 0x44F8, symBinAddr: 0xC70C, symSize: 0x3C }
+  - { offset: 0x11185D, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_4', symObjAddr: 0x4534, symBinAddr: 0xC748, symSize: 0x3C }
+  - { offset: 0x1118B0, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_5', symObjAddr: 0x4570, symBinAddr: 0xC784, symSize: 0x3C }
+  - { offset: 0x111903, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_6', symObjAddr: 0x45AC, symBinAddr: 0xC7C0, symSize: 0x3C }
+  - { offset: 0x111956, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_7', symObjAddr: 0x45E8, symBinAddr: 0xC7FC, symSize: 0x3C }
+  - { offset: 0x1119A9, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_8', symObjAddr: 0x4624, symBinAddr: 0xC838, symSize: 0x3C }
+  - { offset: 0x1119FC, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_9', symObjAddr: 0x4660, symBinAddr: 0xC874, symSize: 0x3C }
+  - { offset: 0x111A4F, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_10', symObjAddr: 0x469C, symBinAddr: 0xC8B0, symSize: 0x3C }
+  - { offset: 0x111AA2, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_11', symObjAddr: 0x46D8, symBinAddr: 0xC8EC, symSize: 0x3C }
+  - { offset: 0x111AF5, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_12', symObjAddr: 0x4714, symBinAddr: 0xC928, symSize: 0x3C }
+  - { offset: 0x111B48, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_13', symObjAddr: 0x4750, symBinAddr: 0xC964, symSize: 0x60 }
+  - { offset: 0x111BAC, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.269', symObjAddr: 0x4810, symBinAddr: 0xC9C4, symSize: 0x3C }
+  - { offset: 0x111BFF, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.278', symObjAddr: 0x484C, symBinAddr: 0xCA00, symSize: 0x3C }
+  - { offset: 0x111C52, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3.289', symObjAddr: 0x4888, symBinAddr: 0xCA3C, symSize: 0x60 }
+  - { offset: 0x111CB6, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_4.304', symObjAddr: 0x48E8, symBinAddr: 0xCA9C, symSize: 0x40 }
+  - { offset: 0x111D2B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s, symObjAddr: 0x4928, symBinAddr: 0xCADC, symSize: 0x38 }
+  - { offset: 0x111D54, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s, symObjAddr: 0x4960, symBinAddr: 0xCB14, symSize: 0x38 }
+  - { offset: 0x111D73, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.313', symObjAddr: 0x4998, symBinAddr: 0xCB4C, symSize: 0x3C }
+  - { offset: 0x111DC6, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.318', symObjAddr: 0x49D4, symBinAddr: 0xCB88, symSize: 0x34 }
+  - { offset: 0x111E08, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_3.335', symObjAddr: 0x4A08, symBinAddr: 0xCBBC, symSize: 0x98 }
+  - { offset: 0x111E9F, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48s56s64s72s, symObjAddr: 0x4AA0, symBinAddr: 0xCC54, symSize: 0x48 }
+  - { offset: 0x111EC8, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s56s64s72s, symObjAddr: 0x4AE8, symBinAddr: 0xCC9C, symSize: 0x48 }
+  - { offset: 0x111EE7, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke.344', symObjAddr: 0x4B30, symBinAddr: 0xCCE4, symSize: 0x3C }
+  - { offset: 0x111F3A, size: 0x8, addend: 0x0, symName: '___37-[PsiphonTunnel handlePsiphonNotice:]_block_invoke_2.349', symObjAddr: 0x4B6C, symBinAddr: 0xCD20, symSize: 0x34 }
+  - { offset: 0x111F7C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel logMessage:]', symObjAddr: 0x4BA0, symBinAddr: 0xCD54, symSize: 0xAC }
+  - { offset: 0x111FFD, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel postDiagnosticMessage:withTimestamp:]', symObjAddr: 0x4C4C, symBinAddr: 0xCE00, symSize: 0xF4 }
+  - { offset: 0x112070, size: 0x8, addend: 0x0, symName: '___53-[PsiphonTunnel postDiagnosticMessage:withTimestamp:]_block_invoke', symObjAddr: 0x4D40, symBinAddr: 0xCEF4, symSize: 0x3C }
+  - { offset: 0x1120D4, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel bindToDevice:error:]', symObjAddr: 0x4D7C, symBinAddr: 0xCF30, symSize: 0xD4 }
+  - { offset: 0x112126, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getDNSServersAsString]', symObjAddr: 0x4E50, symBinAddr: 0xD004, symSize: 0x3C }
+  - { offset: 0x11215E, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel hasNetworkConnectivity]', symObjAddr: 0x4E8C, symBinAddr: 0xD040, symSize: 0x44 }
+  - { offset: 0x1121A3, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel iPv6Synthesize:]', symObjAddr: 0x4ED0, symBinAddr: 0xD084, symSize: 0xC }
+  - { offset: 0x1121E6, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel hasIPv6Route]', symObjAddr: 0x4EDC, symBinAddr: 0xD090, symSize: 0x8 }
+  - { offset: 0x11221A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getNetworkID]', symObjAddr: 0x4EE4, symBinAddr: 0xD098, symSize: 0x13C }
+  - { offset: 0x1122F7, size: 0x8, addend: 0x0, symName: '___29-[PsiphonTunnel getNetworkID]_block_invoke', symObjAddr: 0x5020, symBinAddr: 0xD1D4, symSize: 0xC }
+  - { offset: 0x11234A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel onAccessToken:]', symObjAddr: 0x502C, symBinAddr: 0xD1E0, symSize: 0xD0 }
+  - { offset: 0x1123BD, size: 0x8, addend: 0x0, symName: '___31-[PsiphonTunnel onAccessToken:]_block_invoke', symObjAddr: 0x50FC, symBinAddr: 0xD2B0, symSize: 0xC }
+  - { offset: 0x11240C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel notice:]', symObjAddr: 0x5108, symBinAddr: 0xD2BC, symSize: 0xA0 }
+  - { offset: 0x11249A, size: 0x8, addend: 0x0, symName: '___24-[PsiphonTunnel notice:]_block_invoke', symObjAddr: 0x51A8, symBinAddr: 0xD35C, symSize: 0x30 }
+  - { offset: 0x11250D, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel getSystemDNSServers]', symObjAddr: 0x51D8, symBinAddr: 0xD38C, symSize: 0x2F4 }
+  - { offset: 0x112AE4, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]', symObjAddr: 0x54CC, symBinAddr: 0xD680, symSize: 0x218 }
+  - { offset: 0x112B70, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke', symObjAddr: 0x56E4, symBinAddr: 0xD898, symSize: 0x3C }
+  - { offset: 0x112BD4, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke.385', symObjAddr: 0x5720, symBinAddr: 0xD8D4, symSize: 0x34 }
+  - { offset: 0x112C16, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke_2', symObjAddr: 0x5754, symBinAddr: 0xD908, symSize: 0x34 }
+  - { offset: 0x112C58, size: 0x8, addend: 0x0, symName: '___57-[PsiphonTunnel changeConnectionStateTo:evenIfSameState:]_block_invoke_3', symObjAddr: 0x5788, symBinAddr: 0xD93C, symSize: 0x34 }
+  - { offset: 0x112C9A, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel isLocalProxyAliveAtPort:]', symObjAddr: 0x57BC, symBinAddr: 0xD970, symSize: 0x124 }
+  - { offset: 0x112ECA, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel isLocalProxyAliveAtUnixPath:]', symObjAddr: 0x58E0, symBinAddr: 0xDA94, symSize: 0xEC }
+  - { offset: 0x113068, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel startInternetReachabilityMonitoring]', symObjAddr: 0x59CC, symBinAddr: 0xDB80, symSize: 0x74 }
+  - { offset: 0x11309C, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel stopInternetReachabilityMonitoring]', symObjAddr: 0x5A40, symBinAddr: 0xDBF4, symSize: 0x58 }
+  - { offset: 0x1130D0, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel internetReachabilityChanged:]', symObjAddr: 0x5A98, symBinAddr: 0xDC4C, symSize: 0x220 }
+  - { offset: 0x113193, size: 0x8, addend: 0x0, symName: '___45-[PsiphonTunnel internetReachabilityChanged:]_block_invoke', symObjAddr: 0x5CB8, symBinAddr: 0xDE6C, symSize: 0x3C }
+  - { offset: 0x1131E6, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel getDeviceRegion]', symObjAddr: 0x5CF4, symBinAddr: 0xDEA8, symSize: 0x248 }
+  - { offset: 0x113296, size: 0x8, addend: 0x0, symName: '+[PsiphonTunnel rfc3339Formatter]', symObjAddr: 0x5F3C, symBinAddr: 0xE0F0, symSize: 0xA8 }
+  - { offset: 0x113308, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel tunneledAppDelegate]', symObjAddr: 0x6150, symBinAddr: 0xE304, symSize: 0x18 }
+  - { offset: 0x11333F, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel setTunneledAppDelegate:]', symObjAddr: 0x6168, symBinAddr: 0xE31C, symSize: 0xC }
+  - { offset: 0x113380, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel sessionID]', symObjAddr: 0x6174, symBinAddr: 0xE328, symSize: 0xC }
+  - { offset: 0x1133B7, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel setSessionID:]', symObjAddr: 0x6180, symBinAddr: 0xE334, symSize: 0x8 }
+  - { offset: 0x1133F6, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnel .cxx_destruct]', symObjAddr: 0x6188, symBinAddr: 0xE33C, symSize: 0x8C }
+  - { offset: 0x113429, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback init]', symObjAddr: 0x6214, symBinAddr: 0xE3C8, symSize: 0x88 }
+  - { offset: 0x11348B, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]', symObjAddr: 0x629C, symBinAddr: 0xE450, symSize: 0x15C }
+  - { offset: 0x113531, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke', symObjAddr: 0x63F8, symBinAddr: 0xE5AC, symSize: 0x734 }
+  - { offset: 0x1137FB, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2', symObjAddr: 0x6B2C, symBinAddr: 0xECE0, symSize: 0x160 }
+  - { offset: 0x1138C9, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3', symObjAddr: 0x6C8C, symBinAddr: 0xEE40, symSize: 0x10 }
+  - { offset: 0x113929, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32w40w, symObjAddr: 0x6C9C, symBinAddr: 0xEE50, symSize: 0x34 }
+  - { offset: 0x113952, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32w40w, symObjAddr: 0x6CD0, symBinAddr: 0xEE84, symSize: 0x28 }
+  - { offset: 0x113971, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.562', symObjAddr: 0x6CF8, symBinAddr: 0xEEAC, symSize: 0xC }
+  - { offset: 0x1139C0, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.565', symObjAddr: 0x6D04, symBinAddr: 0xEEB8, symSize: 0xC }
+  - { offset: 0x113A0F, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3.566', symObjAddr: 0x6D10, symBinAddr: 0xEEC4, symSize: 0x19C }
+  - { offset: 0x113ACE, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_4', symObjAddr: 0x6EAC, symBinAddr: 0xF060, symSize: 0xC }
+  - { offset: 0x113B1D, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.570', symObjAddr: 0x6EB8, symBinAddr: 0xF06C, symSize: 0x370 }
+  - { offset: 0x113C87, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.571', symObjAddr: 0x7228, symBinAddr: 0xF3DC, symSize: 0x5C }
+  - { offset: 0x113CE7, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_3.572', symObjAddr: 0x7284, symBinAddr: 0xF438, symSize: 0xB4 }
+  - { offset: 0x113D62, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40r, symObjAddr: 0x7338, symBinAddr: 0xF4EC, symSize: 0x3C }
+  - { offset: 0x113D8B, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.573', symObjAddr: 0x7374, symBinAddr: 0xF528, symSize: 0x10 }
+  - { offset: 0x113DEB, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32b40w48w, symObjAddr: 0x7384, symBinAddr: 0xF538, symSize: 0x44 }
+  - { offset: 0x113E14, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w48w, symObjAddr: 0x73C8, symBinAddr: 0xF57C, symSize: 0x30 }
+  - { offset: 0x113E33, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.575', symObjAddr: 0x73F8, symBinAddr: 0xF5AC, symSize: 0x144 }
+  - { offset: 0x113F12, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke_2.576', symObjAddr: 0x753C, symBinAddr: 0xF6F0, symSize: 0x10 }
+  - { offset: 0x113F72, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40w48w, symObjAddr: 0x754C, symBinAddr: 0xF700, symSize: 0x3C }
+  - { offset: 0x113F9B, size: 0x8, addend: 0x0, symName: '___105-[PsiphonTunnelFeedback startSendFeedback:feedbackConfigJson:uploadPath:loggerDelegate:feedbackDelegate:]_block_invoke.578', symObjAddr: 0x7588, symBinAddr: 0xF73C, symSize: 0x3C }
+  - { offset: 0x11400A, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40w, symObjAddr: 0x75C4, symBinAddr: 0xF778, symSize: 0x30 }
+  - { offset: 0x114033, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40w, symObjAddr: 0x75F4, symBinAddr: 0xF7A8, symSize: 0x28 }
+  - { offset: 0x114052, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback stopSendFeedback]', symObjAddr: 0x761C, symBinAddr: 0xF7D0, symSize: 0x10 }
+  - { offset: 0x114094, size: 0x8, addend: 0x0, symName: '___41-[PsiphonTunnelFeedback stopSendFeedback]_block_invoke', symObjAddr: 0x762C, symBinAddr: 0xF7E0, symSize: 0x4 }
+  - { offset: 0x1140C0, size: 0x8, addend: 0x0, symName: '___41-[PsiphonTunnelFeedback stopSendFeedback]_block_invoke', symObjAddr: 0x762C, symBinAddr: 0xF7E0, symSize: 0x4 }
+  - { offset: 0x1140D4, size: 0x8, addend: 0x0, symName: '-[PsiphonTunnelFeedback .cxx_destruct]', symObjAddr: 0x7630, symBinAddr: 0xF7E4, symSize: 0x30 }
+  - { offset: 0x116158, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim initWithLogger:]', symObjAddr: 0x0, symBinAddr: 0xF814, symSize: 0x78 }
+  - { offset: 0x116201, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim initWithLogger:]', symObjAddr: 0x0, symBinAddr: 0xF814, symSize: 0x78 }
+  - { offset: 0x116248, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim notice:]', symObjAddr: 0x78, symBinAddr: 0xF88C, symSize: 0x18 }
+  - { offset: 0x116295, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNoticeHandlerShim .cxx_destruct]', symObjAddr: 0x90, symBinAddr: 0xF8A4, symSize: 0xC }
+  - { offset: 0x116344, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork initWithTunnelWholeDevice:logger:]', symObjAddr: 0x0, symBinAddr: 0xF8B0, symSize: 0xA4 }
+  - { offset: 0x116441, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork initWithTunnelWholeDevice:logger:]', symObjAddr: 0x0, symBinAddr: 0xF8B0, symSize: 0xA4 }
+  - { offset: 0x116498, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork logMessage:]', symObjAddr: 0xA4, symBinAddr: 0xF954, symSize: 0x18 }
+  - { offset: 0x1164E5, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork hasNetworkConnectivity]', symObjAddr: 0xBC, symBinAddr: 0xF96C, symSize: 0x20 }
+  - { offset: 0x11651C, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork iPv6Synthesize:]', symObjAddr: 0xDC, symBinAddr: 0xF98C, symSize: 0xC }
+  - { offset: 0x11655D, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork getNetworkID]', symObjAddr: 0xE8, symBinAddr: 0xF998, symSize: 0xE4 }
+  - { offset: 0x1165B4, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork hasIPv6Route]', symObjAddr: 0x1CC, symBinAddr: 0xFA7C, symSize: 0x8 }
+  - { offset: 0x1165E7, size: 0x8, addend: 0x0, symName: '-[PsiphonProviderNetwork .cxx_destruct]', symObjAddr: 0x1D4, symBinAddr: 0xFA84, symSize: 0x30 }
+  - { offset: 0x1166A4, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithHostName:]', symObjAddr: 0x0, symBinAddr: 0xFAB4, symSize: 0x64 }
+  - { offset: 0x1166BE, size: 0x8, addend: 0x0, symName: _kReachabilityChangedNotification, symObjAddr: 0x4B0, symBinAddr: 0x12A3020, symSize: 0x0 }
+  - { offset: 0x11671A, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithHostName:]', symObjAddr: 0x0, symBinAddr: 0xFAB4, symSize: 0x64 }
+  - { offset: 0x1167E3, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityWithAddress:]', symObjAddr: 0x64, symBinAddr: 0xFB18, symSize: 0x58 }
+  - { offset: 0x11688E, size: 0x8, addend: 0x0, symName: '+[Reachability reachabilityForInternetConnection]', symObjAddr: 0xBC, symBinAddr: 0xFB70, symSize: 0x60 }
+  - { offset: 0x1168D4, size: 0x8, addend: 0x0, symName: '-[Reachability startNotifier]', symObjAddr: 0x11C, symBinAddr: 0xFBD0, symSize: 0x74 }
+  - { offset: 0x1169B6, size: 0x8, addend: 0x0, symName: _ReachabilityCallback, symObjAddr: 0x190, symBinAddr: 0xFC44, symSize: 0x5C }
+  - { offset: 0x116A05, size: 0x8, addend: 0x0, symName: '-[Reachability stopNotifier]', symObjAddr: 0x1EC, symBinAddr: 0xFCA0, symSize: 0x44 }
+  - { offset: 0x116A7D, size: 0x8, addend: 0x0, symName: '-[Reachability dealloc]', symObjAddr: 0x230, symBinAddr: 0xFCE4, symSize: 0x50 }
+  - { offset: 0x116ABE, size: 0x8, addend: 0x0, symName: '-[Reachability networkStatusForFlags:]', symObjAddr: 0x280, symBinAddr: 0xFD34, symSize: 0x38 }
+  - { offset: 0x116B0F, size: 0x8, addend: 0x0, symName: '-[Reachability connectionRequired]', symObjAddr: 0x2B8, symBinAddr: 0xFD6C, symSize: 0x34 }
+  - { offset: 0x116B89, size: 0x8, addend: 0x0, symName: '-[Reachability currentReachabilityStatus]', symObjAddr: 0x2EC, symBinAddr: 0xFDA0, symSize: 0x48 }
+  - { offset: 0x116BF6, size: 0x8, addend: 0x0, symName: '-[Reachability currentReachabilityFlagsToString]', symObjAddr: 0x334, symBinAddr: 0xFDE8, symSize: 0xD8 }
+  - { offset: 0x116D14, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0xFEC0, symSize: 0x8 }
+  - { offset: 0x116D22, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateStart sharedInstance]', symObjAddr: 0x38, symBinAddr: 0xFEF8, symSize: 0x80 }
+  - { offset: 0x116D4C, size: 0x8, addend: 0x0, symName: _sharedInstance.state, symObjAddr: 0x64C8, symBinAddr: 0x1351E10, symSize: 0x0 }
+  - { offset: 0x116D99, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateComplete sharedInstance]', symObjAddr: 0x1F4, symBinAddr: 0x100B4, symSize: 0x80 }
+  - { offset: 0x116DC3, size: 0x8, addend: 0x0, symName: _sharedInstance.state.18, symObjAddr: 0x64D0, symBinAddr: 0x1351E18, symSize: 0x0 }
+  - { offset: 0x116DE6, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateError sharedInstance]', symObjAddr: 0x288, symBinAddr: 0x10148, symSize: 0x80 }
+  - { offset: 0x116E10, size: 0x8, addend: 0x0, symName: _sharedInstance.state.22, symObjAddr: 0x64D8, symBinAddr: 0x1351E20, symSize: 0x0 }
+  - { offset: 0x116E33, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectStart sharedInstance]', symObjAddr: 0x324, symBinAddr: 0x101E4, symSize: 0x80 }
+  - { offset: 0x116E5D, size: 0x8, addend: 0x0, symName: _sharedInstance.state.26, symObjAddr: 0x64E0, symBinAddr: 0x1351E28, symSize: 0x0 }
+  - { offset: 0x116E80, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectGotKey sharedInstance]', symObjAddr: 0x428, symBinAddr: 0x102E8, symSize: 0x80 }
+  - { offset: 0x116EAA, size: 0x8, addend: 0x0, symName: _sharedInstance.state.31, symObjAddr: 0x64E8, symBinAddr: 0x1351E30, symSize: 0x0 }
+  - { offset: 0x116ECD, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectSeparator sharedInstance]', symObjAddr: 0x518, symBinAddr: 0x103D8, symSize: 0x80 }
+  - { offset: 0x116EF7, size: 0x8, addend: 0x0, symName: _sharedInstance.state.36, symObjAddr: 0x64F0, symBinAddr: 0x1351E38, symSize: 0x0 }
+  - { offset: 0x116F1A, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectGotValue sharedInstance]', symObjAddr: 0x614, symBinAddr: 0x104D4, symSize: 0x80 }
+  - { offset: 0x116F44, size: 0x8, addend: 0x0, symName: _sharedInstance.state.41, symObjAddr: 0x64F8, symBinAddr: 0x1351E40, symSize: 0x0 }
+  - { offset: 0x116F67, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateObjectNeedKey sharedInstance]', symObjAddr: 0x708, symBinAddr: 0x105C8, symSize: 0x80 }
+  - { offset: 0x116F93, size: 0x8, addend: 0x0, symName: _sharedInstance.state.46, symObjAddr: 0x6500, symBinAddr: 0x1351E48, symSize: 0x0 }
+  - { offset: 0x116FB6, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayStart sharedInstance]', symObjAddr: 0x804, symBinAddr: 0x106C4, symSize: 0x80 }
+  - { offset: 0x116FE2, size: 0x8, addend: 0x0, symName: _sharedInstance.state.50, symObjAddr: 0x6508, symBinAddr: 0x1351E50, symSize: 0x0 }
+  - { offset: 0x117005, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayGotValue sharedInstance]', symObjAddr: 0x904, symBinAddr: 0x107C4, symSize: 0x80 }
+  - { offset: 0x117031, size: 0x8, addend: 0x0, symName: _sharedInstance.state.55, symObjAddr: 0x6510, symBinAddr: 0x1351E58, symSize: 0x0 }
+  - { offset: 0x117054, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserStateArrayNeedValue sharedInstance]', symObjAddr: 0xA04, symBinAddr: 0x108C4, symSize: 0x80 }
+  - { offset: 0x117080, size: 0x8, addend: 0x0, symName: _sharedInstance.state.60, symObjAddr: 0x6518, symBinAddr: 0x1351E60, symSize: 0x0 }
+  - { offset: 0x117207, size: 0x8, addend: 0x0, symName: '+[SBJson4StreamParserState sharedInstance]', symObjAddr: 0x0, symBinAddr: 0xFEC0, symSize: 0x8 }
+  - { offset: 0x11723A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parser:shouldAcceptToken:]', symObjAddr: 0x8, symBinAddr: 0xFEC8, symSize: 0x8 }
+  - { offset: 0x117285, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parserShouldReturn:]', symObjAddr: 0x10, symBinAddr: 0xFED0, symSize: 0x8 }
+  - { offset: 0x1172C4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState parser:shouldTransitionTo:]', symObjAddr: 0x18, symBinAddr: 0xFED8, symSize: 0x4 }
+  - { offset: 0x11730B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState needKey]', symObjAddr: 0x1C, symBinAddr: 0xFEDC, symSize: 0x8 }
+  - { offset: 0x11733E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState name]', symObjAddr: 0x24, symBinAddr: 0xFEE4, symSize: 0xC }
+  - { offset: 0x117371, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserState isError]', symObjAddr: 0x30, symBinAddr: 0xFEF0, symSize: 0x8 }
+  - { offset: 0x1173A4, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart parser:shouldAcceptToken:]', symObjAddr: 0xB8, symBinAddr: 0xFF78, symSize: 0x10 }
+  - { offset: 0x1173F1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart parser:shouldTransitionTo:]', symObjAddr: 0xC8, symBinAddr: 0xFF88, symSize: 0x120 }
+  - { offset: 0x117450, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateStart name]', symObjAddr: 0x1E8, symBinAddr: 0x100A8, symSize: 0xC }
+  - { offset: 0x117483, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateComplete name]', symObjAddr: 0x274, symBinAddr: 0x10134, symSize: 0xC }
+  - { offset: 0x1174B6, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateComplete parserShouldReturn:]', symObjAddr: 0x280, symBinAddr: 0x10140, symSize: 0x8 }
+  - { offset: 0x1174F5, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError name]', symObjAddr: 0x308, symBinAddr: 0x101C8, symSize: 0xC }
+  - { offset: 0x117528, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError parserShouldReturn:]', symObjAddr: 0x314, symBinAddr: 0x101D4, symSize: 0x8 }
+  - { offset: 0x117567, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateError isError]', symObjAddr: 0x31C, symBinAddr: 0x101DC, symSize: 0x8 }
+  - { offset: 0x11759A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart name]', symObjAddr: 0x3A4, symBinAddr: 0x10264, symSize: 0xC }
+  - { offset: 0x1175CD, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart parser:shouldAcceptToken:]', symObjAddr: 0x3B0, symBinAddr: 0x10270, symSize: 0x18 }
+  - { offset: 0x11761A, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart parser:shouldTransitionTo:]', symObjAddr: 0x3C8, symBinAddr: 0x10288, symSize: 0x58 }
+  - { offset: 0x117665, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectStart needKey]', symObjAddr: 0x420, symBinAddr: 0x102E0, symSize: 0x8 }
+  - { offset: 0x117698, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey name]', symObjAddr: 0x4A8, symBinAddr: 0x10368, symSize: 0xC }
+  - { offset: 0x1176CB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey parser:shouldAcceptToken:]', symObjAddr: 0x4B4, symBinAddr: 0x10374, symSize: 0xC }
+  - { offset: 0x117718, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotKey parser:shouldTransitionTo:]', symObjAddr: 0x4C0, symBinAddr: 0x10380, symSize: 0x58 }
+  - { offset: 0x117763, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator name]', symObjAddr: 0x598, symBinAddr: 0x10458, symSize: 0xC }
+  - { offset: 0x117796, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator parser:shouldAcceptToken:]', symObjAddr: 0x5A4, symBinAddr: 0x10464, symSize: 0x18 }
+  - { offset: 0x1177E3, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectSeparator parser:shouldTransitionTo:]', symObjAddr: 0x5BC, symBinAddr: 0x1047C, symSize: 0x58 }
+  - { offset: 0x11782E, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue name]', symObjAddr: 0x694, symBinAddr: 0x10554, symSize: 0xC }
+  - { offset: 0x117861, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue parser:shouldAcceptToken:]', symObjAddr: 0x6A0, symBinAddr: 0x10560, symSize: 0x10 }
+  - { offset: 0x1178AE, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectGotValue parser:shouldTransitionTo:]', symObjAddr: 0x6B0, symBinAddr: 0x10570, symSize: 0x58 }
+  - { offset: 0x1178F9, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey name]', symObjAddr: 0x788, symBinAddr: 0x10648, symSize: 0xC }
+  - { offset: 0x11792D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey parser:shouldAcceptToken:]', symObjAddr: 0x794, symBinAddr: 0x10654, symSize: 0x10 }
+  - { offset: 0x11797D, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey parser:shouldTransitionTo:]', symObjAddr: 0x7A4, symBinAddr: 0x10664, symSize: 0x58 }
+  - { offset: 0x1179CB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateObjectNeedKey needKey]', symObjAddr: 0x7FC, symBinAddr: 0x106BC, symSize: 0x8 }
+  - { offset: 0x1179FF, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart name]', symObjAddr: 0x884, symBinAddr: 0x10744, symSize: 0xC }
+  - { offset: 0x117A33, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart parser:shouldAcceptToken:]', symObjAddr: 0x890, symBinAddr: 0x10750, symSize: 0x1C }
+  - { offset: 0x117A83, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayStart parser:shouldTransitionTo:]', symObjAddr: 0x8AC, symBinAddr: 0x1076C, symSize: 0x58 }
+  - { offset: 0x117AD1, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue name]', symObjAddr: 0x984, symBinAddr: 0x10844, symSize: 0xC }
+  - { offset: 0x117B05, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue parser:shouldAcceptToken:]', symObjAddr: 0x990, symBinAddr: 0x10850, symSize: 0x10 }
+  - { offset: 0x117B55, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayGotValue parser:shouldTransitionTo:]', symObjAddr: 0x9A0, symBinAddr: 0x10860, symSize: 0x64 }
+  - { offset: 0x117BA7, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue name]', symObjAddr: 0xA84, symBinAddr: 0x10944, symSize: 0xC }
+  - { offset: 0x117BDB, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue parser:shouldAcceptToken:]', symObjAddr: 0xA90, symBinAddr: 0x10950, symSize: 0x1C }
+  - { offset: 0x117C2B, size: 0x8, addend: 0x0, symName: '-[SBJson4StreamParserStateArrayNeedValue parser:shouldTransitionTo:]', symObjAddr: 0xAAC, symBinAddr: 0x1096C, symSize: 0x58 }
+  - { offset: 0x117D94, size: 0x8, addend: 0x0, symName: '+[Backups excludeFileFromBackup:err:]', symObjAddr: 0x0, symBinAddr: 0x109C4, symSize: 0x90 }
+  - { offset: 0x117DA2, size: 0x8, addend: 0x0, symName: '+[Backups excludeFileFromBackup:err:]', symObjAddr: 0x0, symBinAddr: 0x109C4, symSize: 0x90 }
+  - { offset: 0x117E79, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:]', symObjAddr: 0x0, symBinAddr: 0x10A54, symSize: 0x64 }
+  - { offset: 0x117E87, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:]', symObjAddr: 0x0, symBinAddr: 0x10A54, symSize: 0x64 }
+  - { offset: 0x117EB1, size: 0x8, addend: 0x0, symName: '_countryCodeForTimeZoneName:.countryCodes', symObjAddr: 0xC0A8, symBinAddr: 0x1351E68, symSize: 0x0 }
+  - { offset: 0x117EC7, size: 0x8, addend: 0x0, symName: '_countryCodeForTimeZoneName:.onceToken', symObjAddr: 0xC0B0, symBinAddr: 0x1351E70, symSize: 0x0 }
+  - { offset: 0x117F59, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:].cold.1', symObjAddr: 0x27E4, symBinAddr: 0x8210BC, symSize: 0x14 }
+  - { offset: 0x117F75, size: 0x8, addend: 0x0, symName: '+[IANATimeZoneCountry countryCodeForTimeZoneName:].cold.1', symObjAddr: 0x27E4, symBinAddr: 0x8210BC, symSize: 0x14 }
+  - { offset: 0x117F87, size: 0x8, addend: 0x0, symName: '___50+[IANATimeZoneCountry countryCodeForTimeZoneName:]_block_invoke', symObjAddr: 0x64, symBinAddr: 0x10AB8, symSize: 0x2780 }
+  - { offset: 0x118085, size: 0x8, addend: 0x0, symName: '+[Redactor errorDescription:]', symObjAddr: 0x0, symBinAddr: 0x13238, symSize: 0x124 }
+  - { offset: 0x11809A, size: 0x8, addend: 0x0, symName: '+[Redactor errorDescription:]', symObjAddr: 0x0, symBinAddr: 0x13238, symSize: 0x124 }
 ...
